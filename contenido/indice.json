@@ -93,6 +93,86 @@
   ],
   "entradas": [
     {
+      "fecha": "2026-11-29",
+      "tema": "economia",
+      "titulo": "La vivienda y los impuestos dividen los programas económicos de los partidos a las puertas del 29-N",
+      "resumen": "A las puertas del 29-N, los programas dibujan dos modelos económicos opuestos, con la vivienda como gran campo de batalla.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Real%20Casa%20de%20la%20Aduana%20-%2004.jpg?width=1200",
+      "archivo": "contenido/2026-11-29/economia.md"
+    },
+    {
+      "fecha": "2026-11-29",
+      "tema": "politica-espanola",
+      "titulo": "El Gobierno garantiza «normalidad, seguridad y plenas garantías» en las elecciones y refuerza la ciberseguridad",
+      "resumen": "El Gobierno asegura que el dispositivo del 29-N garantiza normalidad y refuerza la ciberseguridad con más de 100.000 agentes.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Veh%C3%ADculo%20patrulla%20de%20la%20Guardia%20Civil.jpg?width=1200",
+      "archivo": "contenido/2026-11-29/politica-espanola.md"
+    },
+    {
+      "fecha": "2026-11-29",
+      "tema": "politica-internacional",
+      "titulo": "El Tribunal del Derecho del Mar rechaza la petición de Argentina de frenar el proyecto petrolero británico en las Malvinas",
+      "resumen": "El Tribunal del Derecho del Mar rechaza frenar el proyecto petrolero Sea Lion y Argentina anuncia que pedirá un tribunal arbitral.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Atardecer%20en%20el%20Congreso%20de%20la%20Naci%C3%B3n%20Argentina.jpg?width=1200",
+      "archivo": "contenido/2026-11-29/politica-internacional.md"
+    },
+    {
+      "fecha": "2026-11-29",
+      "tema": "internacional",
+      "titulo": "El Med Emre avanza hacia Cartagena sin contaminación en la ruta, pero Murcia recurre el traslado",
+      "resumen": "El buque Med Emre es remolcado a Cartagena sin contaminación detectada en la ruta, mientras Murcia recurre el traslado.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Anna%20Chemical%20Oil%20tanker%20-%20IMO%207384986%20on%20De%C3%BBle%20%283%29.jpg?width=1200",
+      "archivo": "contenido/2026-11-29/internacional.md"
+    },
+    {
+      "fecha": "2026-11-29",
+      "tema": "arte",
+      "titulo": "«La muerte de Marat»: el mártir revolucionario que pintó Jacques-Louis David",
+      "resumen": "Un revolucionario asesinado en su bañera, pintado como un mártir: David convirtió el arte en propaganda política en plena Revolución francesa.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Death%20of%20Marat%20by%20David.jpg?width=1200",
+      "archivo": "contenido/2026-11-29/arte.md",
+      "asunto": "muerte-marat"
+    },
+    {
+      "fecha": "2026-11-29",
+      "tema": "historia",
+      "titulo": "La biblioteca de Alejandría: el sueño de reunir todo el saber del mundo",
+      "resumen": "Quiso reunir todos los libros del mundo. La biblioteca de Alejandría no desapareció en un gran incendio, sino en un lento declive.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Ancientlibraryalex.jpg?width=1200",
+      "archivo": "contenido/2026-11-29/historia.md",
+      "asunto": "biblioteca-alejandria"
+    },
+    {
+      "fecha": "2026-11-29",
+      "tema": "literatura",
+      "titulo": "El «Cancionero» de Petrarca: los poemas a Laura que enseñaron a Europa a escribir de amor",
+      "resumen": "Petrarca escribió durante décadas poemas de amor a una mujer llamada Laura. Su «Cancionero» fijó el modelo de la poesía amorosa europea.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Il%20Canzoniere%20del%20Petrarca.%20-%20btv1b100342875%20%28108%20of%20164%29.jpg?width=1200",
+      "archivo": "contenido/2026-11-29/literatura.md",
+      "asunto": "cancionero-petrarca"
+    },
+    {
+      "fecha": "2026-11-29",
+      "tema": "musica",
+      "titulo": "Moving Pictures",
+      "resumen": "Un trío canadiense que sonaba como una orquesta: con «Moving Pictures», Rush unió la complejidad del progresivo y canciones directas.",
+      "imagen": "https://coverartarchive.org/release-group/40e30dc1-55ac-33e1-85d3-1f1508140bfc/front-500",
+      "archivo": "contenido/2026-11-29/musica.md",
+      "subtitulo": "Rush",
+      "estilo": "Rock progresivo",
+      "asunto": "album-moving-pictures"
+    },
+    {
+      "fecha": "2026-11-29",
+      "tema": "aprende-finanzas",
+      "titulo": "Flujo de caja libre para la empresa y para el accionista",
+      "subtitulo": "FCFF and FCFE",
+      "estilo": "Valoración",
+      "resumen": "Dos medidas del dinero que genera una empresa: una para todos sus financiadores y otra solo para los accionistas. Mezclarlas lleva a errores.",
+      "asunto": "fin-flujo-de-caja-libre-para-la-empresa-y-para-el-accionista",
+      "archivo": "contenido/2026-11-29/aprende-finanzas.md"
+    },
+    {
       "fecha": "2026-11-28",
       "tema": "economia",
       "titulo": "Las pensiones contributivas subirán un 3,5 % en 2027 tras un IPC adelantado del 4,1 % en noviembre",

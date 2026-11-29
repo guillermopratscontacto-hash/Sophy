@@ -1,5 +1,3 @@
-<!-- resumen: Petrarca escribió durante décadas poemas de amor a una mujer llamada Laura. Su «Cancionero» fijó el modelo de la poesía amorosa europea. -->
-
 ## El «Cancionero» de Petrarca: los poemas a Laura que enseñaron a Europa a escribir de amor
 
 *Italia y Aviñón, 1327-1374*

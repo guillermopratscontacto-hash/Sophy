@@ -1,5 +1,3 @@
-<!-- resumen: Dos medidas del dinero que genera una empresa: una para todos sus financiadores y otra solo para los accionistas. Mezclarlas lleva a errores. -->
-
 ## Flujo de caja libre para la empresa y para el accionista
 
 ### FCFF and FCFE

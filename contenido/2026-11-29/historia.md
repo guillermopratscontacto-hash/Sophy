@@ -1,5 +1,3 @@
-<!-- resumen: Quiso reunir todos los libros del mundo. La biblioteca de Alejandría no desapareció en un gran incendio, sino en un lento declive. -->
-
 ## La biblioteca de Alejandría: el sueño de reunir todo el saber del mundo
 
 *Alejandría (Egipto), siglo III a. C.-siglo III d. C.*

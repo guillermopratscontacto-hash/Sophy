@@ -1,5 +1,3 @@
-<!-- resumen: Un revolucionario asesinado en su bañera, pintado como un mártir: David convirtió el arte en propaganda política en plena Revolución francesa. -->
-
 ## «La muerte de Marat»: el mártir revolucionario que pintó Jacques-Louis David
 
 *París, 1793*

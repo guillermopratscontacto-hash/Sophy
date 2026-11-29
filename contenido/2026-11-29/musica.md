@@ -1,5 +1,3 @@
-<!-- resumen: Un trío canadiense que sonaba como una orquesta: con «Moving Pictures», Rush unió la complejidad del progresivo y canciones directas. -->
-
 ## Moving Pictures
 
 ### Rush

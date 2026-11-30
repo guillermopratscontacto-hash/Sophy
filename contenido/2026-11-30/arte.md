@@ -1,5 +1,3 @@
-<!-- resumen: Ghiberti pasó casi treinta años fundiendo unas puertas de bronce para el baptisterio de Florencia. Miguel Ángel las llamó dignas del Paraíso. -->
-
 ## Las Puertas del Paraíso: los relieves de bronce con los que Ghiberti abrió el Renacimiento
 
 *Florencia, 1425-1452*

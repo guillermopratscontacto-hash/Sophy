@@ -93,6 +93,70 @@
   ],
   "entradas": [
     {
+      "fecha": "2026-11-30",
+      "tema": "politica-espanola",
+      "titulo": "El PP gana las elecciones y suma mayoría absoluta con Vox, mientras el PSOE admite la derrota",
+      "resumen": "El PP gana el 29-N con 132 escaños y suma 186 con Vox y UPN; Sánchez admite la derrota y Feijóo deberá pactar su investidura.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Palacio%20Real%20de%20Madrid.%20Fachada%20principal.jpg?width=1200",
+      "archivo": "contenido/2026-11-30/politica-espanola.md"
+    },
+    {
+      "fecha": "2026-11-30",
+      "tema": "politica-internacional",
+      "titulo": "Israel autoriza el despliegue piloto de una fuerza internacional de estabilización en Gaza",
+      "resumen": "El Gabinete de Seguridad israelí autoriza el despliegue «piloto» de una fuerza internacional en Gaza, condicionado al desarme de Hamás.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Jerusalem%20Knesset%20Building%20%282543665854%29.jpg?width=1200",
+      "archivo": "contenido/2026-11-30/politica-internacional.md"
+    },
+    {
+      "fecha": "2026-11-30",
+      "tema": "arte",
+      "titulo": "Las Puertas del Paraíso: los relieves de bronce con los que Ghiberti abrió el Renacimiento",
+      "resumen": "Ghiberti pasó casi treinta años fundiendo unas puertas de bronce para el baptisterio de Florencia. Miguel Ángel las llamó dignas del Paraíso.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Firenze%2C%20battistero%20di%20san%20giovanni%2C%20porta%20del%20paradiso%2002.jpg?width=1200",
+      "archivo": "contenido/2026-11-30/arte.md",
+      "asunto": "puertas-paraiso"
+    },
+    {
+      "fecha": "2026-11-30",
+      "tema": "historia",
+      "titulo": "La Liga Hanseática: la alianza de mercaderes que dominó el norte de Europa",
+      "resumen": "Sin rey ni ejército permanente, una alianza de ciudades mercantiles dominó durante siglos el comercio del mar del Norte y el Báltico.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Ausbreitung%20der%20Hanse%20um%20das%20Jahr%201400-Droysens%2028.jpg?width=1200",
+      "archivo": "contenido/2026-11-30/historia.md",
+      "asunto": "liga-hanseatica"
+    },
+    {
+      "fecha": "2026-11-30",
+      "tema": "literatura",
+      "titulo": "«Fortunata y Jacinta»: el Madrid de Galdós a través de dos mujeres",
+      "resumen": "Dos mujeres, un mismo hombre y todo Madrid como escenario: «Fortunata y Jacinta» es la obra maestra de Benito Pérez Galdós.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Fortunata%20y%20Jacinta%20front%20covers%201887.jpg?width=1200",
+      "archivo": "contenido/2026-11-30/literatura.md",
+      "asunto": "fortunata-jacinta"
+    },
+    {
+      "fecha": "2026-11-30",
+      "tema": "musica",
+      "titulo": "Exile on Main St.",
+      "resumen": "Exiliados en una mansión del sur de Francia, los Rolling Stones grabaron un doble álbum sucio, caótico y lleno de blues.",
+      "imagen": "https://coverartarchive.org/release-group/4838a3c9-fd2b-30a5-83eb-e32545b5d7fc/front-500",
+      "archivo": "contenido/2026-11-30/musica.md",
+      "subtitulo": "The Rolling Stones",
+      "estilo": "Rock",
+      "asunto": "album-exile-on-main-st"
+    },
+    {
+      "fecha": "2026-11-30",
+      "tema": "aprende-finanzas",
+      "titulo": "Opciones reales",
+      "subtitulo": "Real options valuation",
+      "estilo": "Valoración",
+      "resumen": "Una inversión no es solo una apuesta fija: a menudo incluye la opción de ampliarla, retrasarla o abandonarla. Ese margen de maniobra vale dinero.",
+      "asunto": "fin-opciones-reales",
+      "archivo": "contenido/2026-11-30/aprende-finanzas.md"
+    },
+    {
       "fecha": "2026-11-29",
       "tema": "economia",
       "titulo": "La vivienda y los impuestos dividen los programas económicos de los partidos a las puertas del 29-N",

@@ -1,5 +1,3 @@
-<!-- resumen: Dos mujeres, un mismo hombre y todo Madrid como escenario: «Fortunata y Jacinta» es la obra maestra de Benito Pérez Galdós. -->
-
 ## «Fortunata y Jacinta»: el Madrid de Galdós a través de dos mujeres
 
 *Madrid, 1886-1887*

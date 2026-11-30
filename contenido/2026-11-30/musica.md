@@ -1,5 +1,3 @@
-<!-- resumen: Exiliados en una mansión del sur de Francia, los Rolling Stones grabaron un doble álbum sucio, caótico y lleno de blues. -->
-
 ## Exile on Main St.
 
 ### The Rolling Stones

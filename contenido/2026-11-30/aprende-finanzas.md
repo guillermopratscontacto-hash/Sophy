@@ -1,5 +1,3 @@
-<!-- resumen: Una inversión no es solo una apuesta fija: a menudo incluye la opción de ampliarla, retrasarla o abandonarla. Ese margen de maniobra vale dinero. -->
-
 ## Opciones reales
 
 ### Real options valuation

@@ -1,5 +1,3 @@
-<!-- resumen: Sin rey ni ejército permanente, una alianza de ciudades mercantiles dominó durante siglos el comercio del mar del Norte y el Báltico. -->
-
 ## La Liga Hanseática: la alianza de mercaderes que dominó el norte de Europa
 
 *Norte de Europa, siglos XIII-XVII*

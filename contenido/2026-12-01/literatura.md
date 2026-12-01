@@ -1,5 +1,3 @@
-<!-- resumen: 154 sonetos sobre el amor, el tiempo y la muerte, dedicados a un joven y a una misteriosa dama oscura: el Shakespeare más íntimo. -->
-
 ## Los sonetos de Shakespeare: los poemas más íntimos del gran dramaturgo
 
 *Inglaterra, 1609*

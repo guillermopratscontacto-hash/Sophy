@@ -1,5 +1,3 @@
-<!-- resumen: Una prostituta desnuda que mira de frente al público: «Olympia» escandalizó París en 1865 y abrió la puerta a la pintura moderna. -->
-
 ## «Olympia»: la mirada desafiante que escandalizó el Salón de París
 
 *París, 1863*

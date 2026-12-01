@@ -1,5 +1,3 @@
-<!-- resumen: El plátano de Warhol, la voz de Nico y canciones sobre la heroína: un disco que vendió poco en 1967 y fundó el rock alternativo. -->
-
 ## The Velvet Underground & Nico
 
 ### The Velvet Underground

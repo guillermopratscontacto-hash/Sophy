@@ -1,5 +1,3 @@
-<!-- resumen: El 1 de diciembre de 1955, Rosa Parks se negó a ceder su asiento a un hombre blanco. El boicot que siguió cambió Estados Unidos. -->
-
 ## Rosa Parks y el boicot de Montgomery: el asiento que impulsó el movimiento por los derechos civiles
 
 *Montgomery (Alabama), 1955-1956*

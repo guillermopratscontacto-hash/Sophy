@@ -93,6 +93,86 @@
   ],
   "entradas": [
     {
+      "fecha": "2026-12-01",
+      "tema": "economia",
+      "titulo": "Bruselas da luz verde parcial al último pago de los fondos europeos a España",
+      "resumen": "Bruselas aprueba solo en parte el séptimo pago de 25.861 millones por siete hitos incumplidos y abre dos meses de alegaciones.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/European%20Union%20Flags%202.jpg?width=1200",
+      "archivo": "contenido/2026-12-01/economia.md"
+    },
+    {
+      "fecha": "2026-12-01",
+      "tema": "politica-espanola",
+      "titulo": "Sánchez dimite como secretario general del PSOE y no recogerá su acta de diputado",
+      "resumen": "Tras perder el 29-N, Sánchez deja la secretaría general del PSOE y el acta; una gestora dirigirá el partido hasta después de mayo de 2027.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Congreso%20de%20los%20Diputados%20-%20Madrid%2005.jpg?width=1200",
+      "archivo": "contenido/2026-12-01/politica-espanola.md"
+    },
+    {
+      "fecha": "2026-12-01",
+      "tema": "politica-internacional",
+      "titulo": "Un tribunal francés ratifica la culpabilidad de Sarkozy por la financiación libia de su campaña de 2007",
+      "resumen": "Un tribunal de apelación de París ratifica la culpabilidad de Sarkozy por asociación ilícita en la financiación libia de su campaña de 2007.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Palais%20de%20l%27%C3%89lys%C3%A9e%20Rue%20du%20Faubourg%20Saint-Honor%C3%A9%20Paris.jpg?width=1200",
+      "archivo": "contenido/2026-12-01/politica-internacional.md"
+    },
+    {
+      "fecha": "2026-12-01",
+      "tema": "internacional",
+      "titulo": "Scientific Reports, la revista que más publica del mundo, bajo revisión por su crecimiento y estudios fraudulentos",
+      "resumen": "La revisión de EE. UU. sobre Scientific Reports, que ya roza los 50.000 estudios al año, reabre el debate sobre la calidad científica.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/NYC%20Public%20Library%20Research%20Room%20Jan%202006-1-%203.jpg?width=1200",
+      "archivo": "contenido/2026-12-01/internacional.md"
+    },
+    {
+      "fecha": "2026-12-01",
+      "tema": "arte",
+      "titulo": "«Olympia»: la mirada desafiante que escandalizó el Salón de París",
+      "resumen": "Una prostituta desnuda que mira de frente al público: «Olympia» escandalizó París en 1865 y abrió la puerta a la pintura moderna.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Edouard%20Manet%20-%20Olympia%20-%20Google%20Art%20ProjectFXD.jpg?width=1200",
+      "archivo": "contenido/2026-12-01/arte.md",
+      "asunto": "olympia-manet"
+    },
+    {
+      "fecha": "2026-12-01",
+      "tema": "historia",
+      "titulo": "Rosa Parks y el boicot de Montgomery: el asiento que impulsó el movimiento por los derechos civiles",
+      "resumen": "El 1 de diciembre de 1955, Rosa Parks se negó a ceder su asiento a un hombre blanco. El boicot que siguió cambió Estados Unidos.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Rosa%20Parks%201956.jpg?width=1200",
+      "archivo": "contenido/2026-12-01/historia.md",
+      "asunto": "boicot-montgomery"
+    },
+    {
+      "fecha": "2026-12-01",
+      "tema": "literatura",
+      "titulo": "Los sonetos de Shakespeare: los poemas más íntimos del gran dramaturgo",
+      "resumen": "154 sonetos sobre el amor, el tiempo y la muerte, dedicados a un joven y a una misteriosa dama oscura: el Shakespeare más íntimo.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Sonnets1609titlepage.jpg?width=1200",
+      "archivo": "contenido/2026-12-01/literatura.md",
+      "asunto": "sonetos-shakespeare"
+    },
+    {
+      "fecha": "2026-12-01",
+      "tema": "musica",
+      "titulo": "The Velvet Underground & Nico",
+      "resumen": "El plátano de Warhol, la voz de Nico y canciones sobre la heroína: un disco que vendió poco en 1967 y fundó el rock alternativo.",
+      "imagen": "https://coverartarchive.org/release-group/5cbd9d7b-597a-3c5e-bfd1-c2b364215560/front-500",
+      "archivo": "contenido/2026-12-01/musica.md",
+      "subtitulo": "The Velvet Underground",
+      "estilo": "Art rock",
+      "asunto": "album-the-velvet-underground-nico"
+    },
+    {
+      "fecha": "2026-12-01",
+      "tema": "aprende-finanzas",
+      "titulo": "Curva de tipos invertida como señal de recesión",
+      "subtitulo": "Inverted yield curve",
+      "estilo": "Renta fija",
+      "resumen": "Cuando los bonos a corto plazo pagan más que los de largo, suele llegar una recesión. ¿Por qué funciona esta señal y cuándo puede fallar?",
+      "asunto": "fin-curva-de-tipos-invertida-como-senal-de-recesion",
+      "archivo": "contenido/2026-12-01/aprende-finanzas.md"
+    },
+    {
       "fecha": "2026-11-30",
       "tema": "politica-espanola",
       "titulo": "El PP gana las elecciones y suma mayoría absoluta con Vox, mientras el PSOE admite la derrota",

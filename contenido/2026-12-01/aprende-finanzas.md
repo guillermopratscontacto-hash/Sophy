@@ -1,5 +1,3 @@
-<!-- resumen: Cuando los bonos a corto plazo pagan más que los de largo, suele llegar una recesión. ¿Por qué funciona esta señal y cuándo puede fallar? -->
-
 ## Curva de tipos invertida como señal de recesión
 
 ### Inverted yield curve

@@ -1,5 +1,3 @@
-<!-- resumen: Un pianista eléctrico, un saxofón y canciones sobre el sistema escolar y la locura: Supertramp encontró su sonido en 1974. -->
-
 ## Crime of the Century
 
 ### Supertramp

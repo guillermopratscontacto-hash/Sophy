@@ -1,5 +1,3 @@
-<!-- resumen: El primer desnudo masculino de bronce desde la Antigüedad: el David de Donatello es un joven pastor con sombrero que pisa la cabeza de Goliat. -->
-
 ## El David de Donatello: el primer desnudo de bronce del Renacimiento
 
 *Florencia, hacia 1440*

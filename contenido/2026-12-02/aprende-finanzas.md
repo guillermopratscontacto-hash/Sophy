@@ -1,5 +1,3 @@
-<!-- resumen: Si un precio es erróneo, alguien debería aprovecharlo y corregirlo. Pero el arbitraje tiene costes y riesgos que pueden mantener el error mucho tiempo. -->
-
 ## Límites del arbitraje
 
 ### Limits to arbitrage

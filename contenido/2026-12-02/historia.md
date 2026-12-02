@@ -1,5 +1,3 @@
-<!-- resumen: El 2 de diciembre de 1805, Napoleón derrotó a Austria y Rusia en Austerlitz con una trampa magistral. Fue su victoria más célebre. -->
-
 ## Austerlitz: la batalla de los tres emperadores y la obra maestra de Napoleón
 
 *Moravia (actual Chequia), 2 de diciembre de 1805*

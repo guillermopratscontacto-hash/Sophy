@@ -1,5 +1,3 @@
-<!-- resumen: Una novela que se puede leer en dos órdenes distintos: con «Rayuela», Julio Cortázar invitó al lector a construir el libro. -->
-
 ## «Rayuela»: la novela de Cortázar que se lee saltando como en el juego infantil
 
 *París y Buenos Aires, 1963*

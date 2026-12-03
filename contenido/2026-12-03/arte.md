@@ -1,5 +1,3 @@
-<!-- resumen: Miles de puntos de color puro forman una tarde de ocio junto al Sena: Seurat quiso pintar con la precisión de un científico. -->
-
 ## «Tarde de domingo en la isla de la Grande Jatte»: la pintura hecha de puntos
 
 *París, 1884-1886*

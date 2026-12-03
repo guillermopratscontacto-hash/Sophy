@@ -1,5 +1,3 @@
-<!-- resumen: Versos llenos de luz, mitología y palabras latinas: las «Soledades» de Góngora dividieron a los poetas de su tiempo y fascinaron a la generación del 27. -->
-
 ## Las «Soledades» de Góngora: el poema más difícil y deslumbrante del Siglo de Oro
 
 *Córdoba y Madrid, 1613*

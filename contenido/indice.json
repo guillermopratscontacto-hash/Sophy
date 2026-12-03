@@ -93,6 +93,86 @@
   ],
   "entradas": [
     {
+      "fecha": "2026-12-03",
+      "tema": "economia",
+      "titulo": "Inditex logra el mayor beneficio trimestral de su historia, con 2.002 millones de euros",
+      "resumen": "Inditex gana 2.002 millones entre agosto y octubre, un 9,3 % más, el mejor trimestre de su historia pese al alza de costes.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Sede%20de%20inditex%20arteixo.jpg?width=1200",
+      "archivo": "contenido/2026-12-03/economia.md"
+    },
+    {
+      "fecha": "2026-12-03",
+      "tema": "politica-espanola",
+      "titulo": "La UCO pide investigar la relación de Sánchez con la trama del caso Leire Díez",
+      "resumen": "La UCO atribuye a Sánchez un «papel relevante» en la trama del caso Leire Díez; el juez consulta a la Fiscalía y Sánchez lo niega.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Fachada%20-%20Tribunal%20Supremo%20de%20Espana%20-%20Madrid%2005.jpg?width=1200",
+      "archivo": "contenido/2026-12-03/politica-espanola.md"
+    },
+    {
+      "fecha": "2026-12-03",
+      "tema": "politica-internacional",
+      "titulo": "Rusia bombardea Járkiv y Kiev mientras Rubio advierte en la OTAN de que la guerra puede extenderse",
+      "resumen": "Ataques rusos dejan 11 muertos en Ucrania, seis en una estación de Járkiv, y Rubio avisa en la OTAN del riesgo de que la guerra se extienda.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Vista%20general%20del%20Kremlin%2C%20Mosc%C3%BA%2C%20Rusia%2C%202016-10-03%2C%20DD%2018-19%20HDR.jpg?width=1200",
+      "archivo": "contenido/2026-12-03/politica-internacional.md"
+    },
+    {
+      "fecha": "2026-12-03",
+      "tema": "internacional",
+      "titulo": "Ocho grandes empresas europeas se alían en París para desarrollar su propia inteligencia artificial",
+      "resumen": "Ocho grandes empresas europeas se alían con Macron y Von der Leyen para desarrollar chips, computación e IA propios en Europa.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/BalticServers%20data%20center.jpg?width=1200",
+      "archivo": "contenido/2026-12-03/internacional.md"
+    },
+    {
+      "fecha": "2026-12-03",
+      "tema": "arte",
+      "titulo": "«Tarde de domingo en la isla de la Grande Jatte»: la pintura hecha de puntos",
+      "resumen": "Miles de puntos de color puro forman una tarde de ocio junto al Sena: Seurat quiso pintar con la precisión de un científico.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/A%20Sunday%20on%20La%20Grande%20Jatte%2C%20Georges%20Seurat%2C%201884.jpg?width=1200",
+      "archivo": "contenido/2026-12-03/arte.md",
+      "asunto": "grande-jatte"
+    },
+    {
+      "fecha": "2026-12-03",
+      "tema": "historia",
+      "titulo": "La toma de Granada: el final de Al Ándalus en 1492",
+      "resumen": "El 2 de enero de 1492, Boabdil entregó Granada a los Reyes Católicos y terminó el último reino musulmán de la península.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/La%20Rendici%C3%B3n%20de%20Granada%20-%20Pradilla.jpg?width=1200",
+      "archivo": "contenido/2026-12-03/historia.md",
+      "asunto": "toma-granada"
+    },
+    {
+      "fecha": "2026-12-03",
+      "tema": "literatura",
+      "titulo": "Las «Soledades» de Góngora: el poema más difícil y deslumbrante del Siglo de Oro",
+      "resumen": "Versos llenos de luz, mitología y palabras latinas: las «Soledades» de Góngora dividieron a los poetas de su tiempo y fascinaron a la generación del 27.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Diego%20Rodr%C3%ADguez%20de%20Silva%20y%20Vel%C3%A1zquez%20-%20Luis%20de%20G%C3%B3ngora%20y%20Argote%20-%20Google%20Art%20Project.jpg?width=1200",
+      "archivo": "contenido/2026-12-03/literatura.md",
+      "asunto": "soledades-gongora"
+    },
+    {
+      "fecha": "2026-12-03",
+      "tema": "musica",
+      "titulo": "Highway 61 Revisited",
+      "resumen": "Bob Dylan se pasó a la guitarra eléctrica y grabó en 1965 seis minutos que cambiaron el rock: «Like a Rolling Stone».",
+      "imagen": "https://coverartarchive.org/release-group/fb48b1dc-412f-36aa-8820-1023c08c46c6/front-500",
+      "archivo": "contenido/2026-12-03/musica.md",
+      "subtitulo": "Bob Dylan",
+      "estilo": "Folk rock",
+      "asunto": "album-highway-61-revisited"
+    },
+    {
+      "fecha": "2026-12-03",
+      "tema": "aprende-finanzas",
+      "titulo": "Carried interest, hurdle rate y catch-up",
+      "subtitulo": "Carried interest and distribution waterfall",
+      "estilo": "Capital privado",
+      "resumen": "Cómo cobran los gestores de capital privado: una rentabilidad mínima para los inversores, una fase de recuperación y un 20 % de las ganancias.",
+      "asunto": "fin-carried-interest-hurdle-rate-y-catch-up",
+      "archivo": "contenido/2026-12-03/aprende-finanzas.md"
+    },
+    {
       "fecha": "2026-12-02",
       "tema": "economia",
       "titulo": "Los empresarios advierten al próximo Gobierno de que España necesita más mano de obra extranjera",

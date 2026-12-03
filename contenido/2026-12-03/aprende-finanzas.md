@@ -1,5 +1,3 @@
-<!-- resumen: Cómo cobran los gestores de capital privado: una rentabilidad mínima para los inversores, una fase de recuperación y un 20 % de las ganancias. -->
-
 ## Carried interest, hurdle rate y catch-up
 
 ### Carried interest and distribution waterfall

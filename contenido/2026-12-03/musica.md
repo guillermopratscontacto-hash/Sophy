@@ -1,5 +1,3 @@
-<!-- resumen: Bob Dylan se pasó a la guitarra eléctrica y grabó en 1965 seis minutos que cambiaron el rock: «Like a Rolling Stone». -->
-
 ## Highway 61 Revisited
 
 ### Bob Dylan

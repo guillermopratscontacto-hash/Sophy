@@ -1,5 +1,3 @@
-<!-- resumen: El 2 de enero de 1492, Boabdil entregó Granada a los Reyes Católicos y terminó el último reino musulmán de la península. -->
-
 ## La toma de Granada: el final de Al Ándalus en 1492
 
 *Granada, 1482-1492*

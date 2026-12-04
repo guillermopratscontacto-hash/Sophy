@@ -1,5 +1,3 @@
-<!-- resumen: Tres barcos, unos noventa hombres y un error de cálculo: así llegó Colón en 1492 a unas islas que creyó en Asia. -->
-
 ## El primer viaje de Colón: tres barcos y un error que cambió el mundo
 
 *Palos de la Frontera y el Caribe, 1492-1493*

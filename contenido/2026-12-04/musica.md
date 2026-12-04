@@ -1,5 +1,3 @@
-<!-- resumen: Desde Granada, Los Planetas grabaron un disco de guitarras envolventes sobre la juventud y la tristeza: indie en español de culto. -->
-
 ## Una semana en el motor de un autobús
 
 ### Los Planetas

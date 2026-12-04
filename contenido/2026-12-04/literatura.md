@@ -1,5 +1,3 @@
-<!-- resumen: Fiestas fastuosas, una luz verde al otro lado de la bahía y un sueño imposible: «El gran Gatsby» es el retrato de la América de los años veinte. -->
-
 ## «El gran Gatsby»: la luz verde que Fitzgerald puso al final del sueño americano
 
 *Estados Unidos, 1925*

@@ -1,5 +1,3 @@
-<!-- resumen: Lleva casi siete siglos al aire libre desde que un maremoto destruyó su templo: el Gran Buda de Kamakura es un gigante de bronce sereno. -->
-
 ## El Gran Buda de Kamakura: un gigante de bronce que medita a la intemperie
 
 *Kamakura (Japón), siglo XIII*

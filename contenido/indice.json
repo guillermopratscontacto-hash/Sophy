@@ -93,6 +93,86 @@
   ],
   "entradas": [
     {
+      "fecha": "2026-12-04",
+      "tema": "economia",
+      "titulo": "Garamendi pide a Vox «dejar de ser populista» y defiende que hay sitio para más trabajadores extranjeros",
+      "resumen": "El presidente de la CEOE pide a Vox «dejar de ser populista» y defiende que España tiene sitio para más trabajadores extranjeros.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Apartment%20building%20under%20construction%20in%20Civic%20April%202018.jpg?width=1200",
+      "archivo": "contenido/2026-12-04/economia.md"
+    },
+    {
+      "fecha": "2026-12-04",
+      "tema": "politica-espanola",
+      "titulo": "Feijóo y Abascal activan la negociación para formar Gobierno con un equipo reducido y bajo discreción",
+      "resumen": "Feijóo y Abascal se reunieron el miércoles y pactaron un equipo negociador reducido y total discreción para formar Gobierno.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Congreso%20de%20los%20Diputados%20-%20Madrid%2004.jpg?width=1200",
+      "archivo": "contenido/2026-12-04/politica-espanola.md"
+    },
+    {
+      "fecha": "2026-12-04",
+      "tema": "politica-internacional",
+      "titulo": "Jensen Huang admite ante el Senado que chips de Nvidia probablemente llegaron de contrabando a China",
+      "resumen": "El consejero delegado de Nvidia admite ante el Senado que probablemente hubo contrabando de chips a China, pero niega saber de la trama.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/United%20States%20Capitol%20-%20west%20front.jpg?width=1200",
+      "archivo": "contenido/2026-12-04/politica-internacional.md"
+    },
+    {
+      "fecha": "2026-12-04",
+      "tema": "internacional",
+      "titulo": "El Niño de 2026 se convierte en el más fuerte desde que existen registros, según la ONU",
+      "resumen": "La ONU califica el El Niño de 2026 como el más intenso desde que hay registros; noviembre superó por primera vez los 2 °C sobre la era preindustrial.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Closeup%20aerial%20view%20of%20bridge%20and%20flooded%20houses%20-%20NARA%20-%20285953.jpg?width=1200",
+      "archivo": "contenido/2026-12-04/internacional.md"
+    },
+    {
+      "fecha": "2026-12-04",
+      "tema": "arte",
+      "titulo": "El Gran Buda de Kamakura: un gigante de bronce que medita a la intemperie",
+      "resumen": "Lleva casi siete siglos al aire libre desde que un maremoto destruyó su templo: el Gran Buda de Kamakura es un gigante de bronce sereno.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Templo%20K%C5%8Dtoku-in%2C%20Kamakura%20-%202026%20-%2005.jpg?width=1200",
+      "archivo": "contenido/2026-12-04/arte.md",
+      "asunto": "buda-kamakura"
+    },
+    {
+      "fecha": "2026-12-04",
+      "tema": "historia",
+      "titulo": "El primer viaje de Colón: tres barcos y un error que cambió el mundo",
+      "resumen": "Tres barcos, unos noventa hombres y un error de cálculo: así llegó Colón en 1492 a unas islas que creyó en Asia.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Landing%20of%20Columbus%20%282%29.jpg?width=1200",
+      "archivo": "contenido/2026-12-04/historia.md",
+      "asunto": "primer-viaje-colon"
+    },
+    {
+      "fecha": "2026-12-04",
+      "tema": "literatura",
+      "titulo": "«El gran Gatsby»: la luz verde que Fitzgerald puso al final del sueño americano",
+      "resumen": "Fiestas fastuosas, una luz verde al otro lado de la bahía y un sueño imposible: «El gran Gatsby» es el retrato de la América de los años veinte.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Great%20Gatsby%20Cover%201925%20Retouched.jpg?width=1200",
+      "archivo": "contenido/2026-12-04/literatura.md",
+      "asunto": "gran-gatsby"
+    },
+    {
+      "fecha": "2026-12-04",
+      "tema": "musica",
+      "titulo": "Una semana en el motor de un autobús",
+      "resumen": "Desde Granada, Los Planetas grabaron un disco de guitarras envolventes sobre la juventud y la tristeza: indie en español de culto.",
+      "imagen": "https://coverartarchive.org/release-group/1c99d609-bebf-333f-b2f6-f699e15f402e/front-500",
+      "archivo": "contenido/2026-12-04/musica.md",
+      "subtitulo": "Los Planetas",
+      "estilo": "Indie rock",
+      "asunto": "album-una-semana-en-el-motor-de-un-autobus"
+    },
+    {
+      "fecha": "2026-12-04",
+      "tema": "aprende-finanzas",
+      "titulo": "Swap de tipos de interés",
+      "subtitulo": "Interest rate swap",
+      "estilo": "Derivados",
+      "resumen": "Dos empresas intercambian pagos de intereses: una paga un tipo fijo y recibe uno variable. Es el derivado más negociado del mundo.",
+      "asunto": "fin-swap-de-tipos-de-interes",
+      "archivo": "contenido/2026-12-04/aprende-finanzas.md"
+    },
+    {
       "fecha": "2026-12-03",
       "tema": "economia",
       "titulo": "Inditex logra el mayor beneficio trimestral de su historia, con 2.002 millones de euros",

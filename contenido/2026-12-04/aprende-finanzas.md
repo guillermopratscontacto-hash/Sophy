@@ -1,5 +1,3 @@
-<!-- resumen: Dos empresas intercambian pagos de intereses: una paga un tipo fijo y recibe uno variable. Es el derivado más negociado del mundo. -->
-
 ## Swap de tipos de interés
 
 ### Interest rate swap

@@ -1,5 +1,3 @@
-<!-- resumen: La Gran Pirámide fue durante casi 4.000 años el edificio más alto del mundo. Cómo se construyó sigue siendo objeto de investigación. -->
-
 ## Las pirámides de Guiza: cómo se levantaron las tumbas de los faraones
 
 *Egipto, hacia 2600-2500 a. C.*

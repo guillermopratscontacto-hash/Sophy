@@ -93,6 +93,102 @@
   ],
   "entradas": [
     {
+      "fecha": "2026-12-05",
+      "tema": "economia",
+      "titulo": "La OCDE prevé que España supere el límite de gasto pactado con Bruselas en 2026 y 2027",
+      "resumen": "La OCDE avisa de que España superará la senda de gasto pactada con Bruselas en 2026 y 2027 y pide ahorrar el crecimiento.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Ch%C3%A2teau%20de%20la%20Muette%2C%20Paris%2020%20March%202019%20002.jpg?width=1200",
+      "archivo": "contenido/2026-12-05/economia.md"
+    },
+    {
+      "fecha": "2026-12-05",
+      "tema": "politica-espanola",
+      "titulo": "El PSOE propone una gestora de 22 miembros presidida por Armengol y coordinada por Torró",
+      "resumen": "La ejecutiva del PSOE propone una gestora de 22 miembros, presidida por Armengol y coordinada por Torró, que el Comité Federal votará hoy.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Palacio%20de%20Comunicaciones%2C%20Plaza%20de%20Cibeles%2C%20Madrid%2C%20Espa%C3%B1a%2C%202017-05-18%2C%20DD%2032-34%20HDR.jpg?width=1200",
+      "archivo": "contenido/2026-12-05/politica-espanola.md"
+    },
+    {
+      "fecha": "2026-12-05",
+      "tema": "politica-internacional",
+      "titulo": "Una avioneta lanza panfletos contra el Gobierno cubano sobre el centro de La Habana",
+      "resumen": "Una avioneta pilotada por un activista canadiense sobrevoló La Habana y lanzó panfletos; el Gobierno cubano habla de «provocación».",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/El%20Capitolio%20Havana%20Cuba.jpg?width=1200",
+      "archivo": "contenido/2026-12-05/politica-internacional.md"
+    },
+    {
+      "fecha": "2026-12-05",
+      "tema": "internacional",
+      "titulo": "La agencia del cáncer de la OMS clasifica el cannabis fumado como «probablemente cancerígeno»",
+      "resumen": "La agencia del cáncer de la OMS clasifica el cannabis fumado como «probablemente cancerígeno» para las personas (grupo 2A).",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Castellon%20Pharmacy%20New%20Orleans%20Empty%20Shelves%20where%20TP%20and%20Wipes%20were.jpg?width=1200",
+      "archivo": "contenido/2026-12-05/internacional.md"
+    },
+    {
+      "fecha": "2026-12-05",
+      "tema": "politica-monetaria",
+      "titulo": "El empleo de EE. UU. cae en noviembre a pocos días de la reunión de la Reserva Federal",
+      "resumen": "Un mal dato de empleo en EE. UU. antes de la Fed, la reunión del BCE del 17 de diciembre y el aviso del Banco de España sobre la deuda.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Eccles%20Building%20%2826088200676%29.jpg?width=1200",
+      "archivo": "contenido/2026-12-05/politica-monetaria.md"
+    },
+    {
+      "fecha": "2026-12-05",
+      "tema": "fusiones",
+      "titulo": "Tesla y SpaceX aceleran la negociación de una fusión que podría anunciarse antes de Navidad",
+      "resumen": "Tesla y SpaceX negocian una fusión que, según CNBC, podrían anunciar antes de Navidad y sería la mayor operación de la historia.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20Gigafactory%201%20-%20December%202019.jpg?width=1200",
+      "archivo": "contenido/2026-12-05/fusiones.md"
+    },
+    {
+      "fecha": "2026-12-05",
+      "tema": "arte",
+      "titulo": "«Los jugadores de cartas»: la partida silenciosa de Cézanne",
+      "resumen": "Dos campesinos absortos ante una mesa: Cézanne convirtió una partida de cartas en un estudio de formas que anunció el arte moderno.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Les%20Joueurs%20de%20cartes%2C%20par%20Paul%20C%C3%A9zanne.jpg?width=1200",
+      "archivo": "contenido/2026-12-05/arte.md",
+      "asunto": "jugadores-cartas"
+    },
+    {
+      "fecha": "2026-12-05",
+      "tema": "historia",
+      "titulo": "Las pirámides de Guiza: cómo se levantaron las tumbas de los faraones",
+      "resumen": "La Gran Pirámide fue durante casi 4.000 años el edificio más alto del mundo. Cómo se construyó sigue siendo objeto de investigación.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Pyramids%20of%20the%20Giza%20Necropolis.jpg?width=1200",
+      "archivo": "contenido/2026-12-05/historia.md",
+      "asunto": "piramides-guiza"
+    },
+    {
+      "fecha": "2026-12-05",
+      "tema": "literatura",
+      "titulo": "«El paraíso perdido»: el poema que Milton dictó ciego sobre la caída del hombre",
+      "resumen": "Ciego y derrotado políticamente, John Milton dictó un poema épico sobre la caída de Satanás y de Adán y Eva que fascinó a los románticos.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Houghton%20EC65.M6427P.1667aa%20-%20Paradise%20Lost%2C%201667.jpg?width=1200",
+      "archivo": "contenido/2026-12-05/literatura.md",
+      "asunto": "paraiso-perdido"
+    },
+    {
+      "fecha": "2026-12-05",
+      "tema": "musica",
+      "titulo": "Machine Head",
+      "resumen": "Un incendio en un casino de Montreux y una canción que todos los guitarristas aprenden: Deep Purple grabó «Machine Head» en 1972.",
+      "imagen": "https://coverartarchive.org/release-group/d00243c5-adcf-3018-9aa7-1957d7a5a774/front-500",
+      "archivo": "contenido/2026-12-05/musica.md",
+      "subtitulo": "Deep Purple",
+      "estilo": "Hard rock",
+      "asunto": "album-machine-head"
+    },
+    {
+      "fecha": "2026-12-05",
+      "tema": "aprende-finanzas",
+      "titulo": "Efecto Balassa-Samuelson",
+      "subtitulo": "Balassa-Samuelson effect",
+      "estilo": "Macroeconomía internacional",
+      "resumen": "Un corte de pelo es mucho más caro en Suiza que en la India, aunque sea el mismo servicio. El efecto Balassa-Samuelson explica por qué.",
+      "asunto": "fin-efecto-balassa-samuelson",
+      "archivo": "contenido/2026-12-05/aprende-finanzas.md"
+    },
+    {
       "fecha": "2026-12-04",
       "tema": "economia",
       "titulo": "Garamendi pide a Vox «dejar de ser populista» y defiende que hay sitio para más trabajadores extranjeros",

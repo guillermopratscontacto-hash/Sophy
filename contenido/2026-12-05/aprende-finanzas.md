@@ -1,5 +1,3 @@
-<!-- resumen: Un corte de pelo es mucho más caro en Suiza que en la India, aunque sea el mismo servicio. El efecto Balassa-Samuelson explica por qué. -->
-
 ## Efecto Balassa-Samuelson
 
 ### Balassa-Samuelson effect

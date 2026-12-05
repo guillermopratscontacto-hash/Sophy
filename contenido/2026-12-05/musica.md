@@ -1,5 +1,3 @@
-<!-- resumen: Un incendio en un casino de Montreux y una canción que todos los guitarristas aprenden: Deep Purple grabó «Machine Head» en 1972. -->
-
 ## Machine Head
 
 ### Deep Purple

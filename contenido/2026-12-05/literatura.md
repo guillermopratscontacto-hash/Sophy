@@ -1,5 +1,3 @@
-<!-- resumen: Ciego y derrotado políticamente, John Milton dictó un poema épico sobre la caída de Satanás y de Adán y Eva que fascinó a los románticos. -->
-
 ## «El paraíso perdido»: el poema que Milton dictó ciego sobre la caída del hombre
 
 *Inglaterra, 1667*

@@ -1,5 +1,3 @@
-<!-- resumen: Dos campesinos absortos ante una mesa: Cézanne convirtió una partida de cartas en un estudio de formas que anunció el arte moderno. -->
-
 ## «Los jugadores de cartas»: la partida silenciosa de Cézanne
 
 *Aix-en-Provence, 1890-1895*

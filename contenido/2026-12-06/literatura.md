@@ -1,5 +1,3 @@
-<!-- resumen: Un amor salvaje en los páramos de Yorkshire, contado entre fantasmas y venganzas: la única novela de Emily Brontë desconcertó a sus contemporáneos. -->
-
 ## «Cumbres borrascosas»: la novela salvaje de Emily Brontë
 
 *Inglaterra, 1847*

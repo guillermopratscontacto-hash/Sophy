@@ -1,5 +1,3 @@
-<!-- resumen: Música clásica, canción italiana y rock progresivo: el debut de la Premiata Forneria Marconi demostró que Italia tenía su propio progresivo. -->
-
 ## Storia di un minuto
 
 ### Premiata Forneria Marconi

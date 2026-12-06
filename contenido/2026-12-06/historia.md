@@ -1,5 +1,3 @@
-<!-- resumen: Votada el 6 de diciembre de 1978, la Constitución cerró la transición de la dictadura a la democracia tras un largo proceso de consensos. -->
-
 ## La Constitución de 1978: el pacto que cerró la transición a la democracia
 
 *España, 1977-1978*

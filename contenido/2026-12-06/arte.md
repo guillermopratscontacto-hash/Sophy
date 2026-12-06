@@ -1,5 +1,3 @@
-<!-- resumen: Degas la vistió con tutú de verdad y pelo natural, y el público de 1881 la encontró monstruosa. Hoy es una de las esculturas más queridas. -->
-
 ## «La pequeña bailarina de catorce años»: la escultura de Degas que escandalizó por realista
 
 *París, 1878-1881*

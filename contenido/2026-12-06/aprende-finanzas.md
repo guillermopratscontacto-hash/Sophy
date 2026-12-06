@@ -1,5 +1,3 @@
-<!-- resumen: El PER compara el precio con el beneficio; el EV/EBITDA, el valor de todo el negocio con su resultado operativo. Cada uno sirve para algo distinto. -->
-
 ## Múltiplos de valoración: EV/EBITDA frente a PER
 
 ### EV/EBITDA versus P/E

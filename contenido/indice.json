@@ -93,6 +93,86 @@
   ],
   "entradas": [
     {
+      "fecha": "2026-12-06",
+      "tema": "economia",
+      "titulo": "El Gobierno propone recortar los cargos de la luz un 5,65 % y la CNMC los peajes un 3,7 % para 2027",
+      "resumen": "Transición Ecológica propone bajar un 5,65 % los cargos de la luz y la CNMC un 3,7 % los peajes, aunque la energía seguirá al alza.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Anchor%20pylon%20of%20high-voltage%20overhead%20power%20line%20750%20kV.jpg?width=1200",
+      "archivo": "contenido/2026-12-06/economia.md"
+    },
+    {
+      "fecha": "2026-12-06",
+      "tema": "politica-espanola",
+      "titulo": "Vox votará a favor de investir a Feijóo aunque no haya acuerdo de Gobierno con el PP",
+      "resumen": "Vox votará sí a la investidura de Feijóo con sus 52 diputados, haya o no pacto de Gobierno, mientras PP y Vox negocian con discreción.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Congreso%20de%20los%20Diputados%20-%20Madrid%2003.jpg?width=1200",
+      "archivo": "contenido/2026-12-06/politica-espanola.md"
+    },
+    {
+      "fecha": "2026-12-06",
+      "tema": "politica-internacional",
+      "titulo": "Machado y González reúnen a miles de peregrinos en Guanare entre ataques de grupos chavistas a su caravana",
+      "resumen": "María Corina Machado y Edmundo González celebran su primer acto público conjunto en Guanare, con incidentes de grupos oficialistas.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Caracas%20skyline%20and%20Avila%20mountain%20from%20my%20penthouse.JPG?width=1200",
+      "archivo": "contenido/2026-12-06/politica-internacional.md"
+    },
+    {
+      "fecha": "2026-12-06",
+      "tema": "internacional",
+      "titulo": "Ejecutado Nidal Hasan, autor de la matanza de Fort Hood, en la primera ejecución militar de EE. UU. desde 1961",
+      "resumen": "Nidal Hasan, autor de la matanza de Fort Hood en 2009, fue ejecutado por fusilamiento, la primera ejecución militar en EE. UU. desde 1961.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Prison%20cell%20block.jpg?width=1200",
+      "archivo": "contenido/2026-12-06/internacional.md"
+    },
+    {
+      "fecha": "2026-12-06",
+      "tema": "arte",
+      "titulo": "«La pequeña bailarina de catorce años»: la escultura de Degas que escandalizó por realista",
+      "resumen": "Degas la vistió con tutú de verdad y pelo natural, y el público de 1881 la encontró monstruosa. Hoy es una de las esculturas más queridas.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Little%20Fourteen-Year-Old%20Dancer%20MET%20DP-14939-005.jpg?width=1200",
+      "archivo": "contenido/2026-12-06/arte.md",
+      "asunto": "bailarina-degas"
+    },
+    {
+      "fecha": "2026-12-06",
+      "tema": "historia",
+      "titulo": "La Constitución de 1978: el pacto que cerró la transición a la democracia",
+      "resumen": "Votada el 6 de diciembre de 1978, la Constitución cerró la transición de la dictadura a la democracia tras un largo proceso de consensos.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Constituci%C3%B3n%20Espa%C3%B1ola%20de%201978.JPG?width=1200",
+      "archivo": "contenido/2026-12-06/historia.md",
+      "asunto": "constitucion-1978"
+    },
+    {
+      "fecha": "2026-12-06",
+      "tema": "literatura",
+      "titulo": "«Cumbres borrascosas»: la novela salvaje de Emily Brontë",
+      "resumen": "Un amor salvaje en los páramos de Yorkshire, contado entre fantasmas y venganzas: la única novela de Emily Brontë desconcertó a sus contemporáneos.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Houghton%20Lowell%201238.5%20%28A%29%20-%20Wuthering%20Heights%2C%201847.jpg?width=1200",
+      "archivo": "contenido/2026-12-06/literatura.md",
+      "asunto": "cumbres-borrascosas"
+    },
+    {
+      "fecha": "2026-12-06",
+      "tema": "musica",
+      "titulo": "Storia di un minuto",
+      "resumen": "Música clásica, canción italiana y rock progresivo: el debut de la Premiata Forneria Marconi demostró que Italia tenía su propio progresivo.",
+      "imagen": "https://coverartarchive.org/release-group/8a3ea51c-ea62-3ebb-9b05-624aec86fae5/front-500",
+      "archivo": "contenido/2026-12-06/musica.md",
+      "subtitulo": "Premiata Forneria Marconi",
+      "estilo": "Rock progresivo",
+      "asunto": "album-storia-di-un-minuto"
+    },
+    {
+      "fecha": "2026-12-06",
+      "tema": "aprende-finanzas",
+      "titulo": "Múltiplos de valoración: EV/EBITDA frente a PER",
+      "subtitulo": "EV/EBITDA versus P/E",
+      "estilo": "Valoración",
+      "resumen": "El PER compara el precio con el beneficio; el EV/EBITDA, el valor de todo el negocio con su resultado operativo. Cada uno sirve para algo distinto.",
+      "asunto": "fin-multiplos-de-valoracion-ev-ebitda-frente-a-per",
+      "archivo": "contenido/2026-12-06/aprende-finanzas.md"
+    },
+    {
       "fecha": "2026-12-05",
       "tema": "economia",
       "titulo": "La OCDE prevé que España supere el límite de gasto pactado con Bruselas en 2026 y 2027",

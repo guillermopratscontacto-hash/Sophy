@@ -1,5 +1,3 @@
-<!-- resumen: Gauguin pintó en Tahití tres preguntas sobre el sentido de la vida en un lienzo enorme, en uno de los peores momentos de su existencia. -->
-
 ## «¿De dónde venimos? ¿Qué somos? ¿Adónde vamos?»: el testamento pictórico de Gauguin
 
 *Tahití, 1897-1898*

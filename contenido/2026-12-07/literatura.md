@@ -1,5 +1,3 @@
-<!-- resumen: Encerrado en una celda de Toledo, un fraile compuso de memoria algunos de los poemas más altos de la lengua española. -->
-
 ## San Juan de la Cruz: los poemas que nacieron en una celda de Toledo
 
 *Castilla, 1577-1584*

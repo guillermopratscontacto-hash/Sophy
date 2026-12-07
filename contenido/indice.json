@@ -93,6 +93,85 @@
   ],
   "entradas": [
     {
+      "fecha": "2026-12-07",
+      "tema": "economia",
+      "titulo": "Argentina cae de nuevo en recesión con una inflación del 33 % y 32.429 empresas cerradas desde 2023",
+      "resumen": "Tres años después del ajuste de Milei, la inflación sigue en el 33 % anual y han cerrado 32.429 empresas.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Parte%20superior%20del%20Obelisco%20de%20Buenos%20Aires.jpg?width=1200",
+      "archivo": "contenido/2026-12-07/economia.md"
+    },
+    {
+      "fecha": "2026-12-07",
+      "tema": "politica-espanola",
+      "titulo": "El PSOE aprueba la gestora de Armengol en un comité federal de unidad y aplaza la fecha del congreso",
+      "resumen": "El comité federal del PSOE aprueba la gestora de Armengol casi por unanimidad y aplaza el debate sobre el congreso.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Calle%20de%20Ferraz%20%28Madrid%29%2001.jpg?width=1200",
+      "archivo": "contenido/2026-12-07/politica-espanola.md"
+    },
+    {
+      "fecha": "2026-12-07",
+      "tema": "politica-internacional",
+      "titulo": "Eisenkot anuncia que ha formado Gobierno en Israel el último día de su plazo",
+      "resumen": "Gadi Eisenkot informa a Herzog de que ha formado Gobierno y la Knesset tiene siete días para votarlo.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Tel%20Aviv%20Skyline%2002.jpg?width=1200",
+      "archivo": "contenido/2026-12-07/politica-internacional.md"
+    },
+    {
+      "fecha": "2026-12-07",
+      "tema": "internacional",
+      "titulo": "Los hutíes alcanzan con un dron la Torre Al-Faisalah de Riad, sin víctimas conocidas",
+      "resumen": "Un dron hutí alcanza la Torre Al-Faisalah de Riad mientras la guerra entre EE. UU. e Irán vive su mayor intensidad desde el verano.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Riyadh%20Skyline.jpg?width=1200",
+      "archivo": "contenido/2026-12-07/internacional.md"
+    },
+    {
+      "fecha": "2026-12-07",
+      "tema": "arte",
+      "titulo": "«¿De dónde venimos? ¿Qué somos? ¿Adónde vamos?»: el testamento pictórico de Gauguin",
+      "resumen": "Gauguin pintó en Tahití tres preguntas sobre el sentido de la vida en un lienzo enorme, en uno de los peores momentos de su existencia.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Gauguin%20-%20Where%20Do%20We%20Come%20From%3F%20What%20Are%20We%3F%20Where%20Are%20We%20Going%3F%20%281897-98%29.jpg?width=1200",
+      "archivo": "contenido/2026-12-07/arte.md"
+    },
+    {
+      "fecha": "2026-12-07",
+      "tema": "historia",
+      "titulo": "Pearl Harbor: el ataque por sorpresa que llevó a Estados Unidos a la Segunda Guerra Mundial",
+      "resumen": "La mañana del 7 de diciembre de 1941, aviones japoneses atacaron la flota estadounidense en Hawái. Estados Unidos entró en la guerra.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Attack%20on%20Pearl%20Harbor%20Japanese%20planes%20view.jpg?width=1200",
+      "archivo": "contenido/2026-12-07/historia.md",
+      "asunto": "pearl-harbor"
+    },
+    {
+      "fecha": "2026-12-07",
+      "tema": "literatura",
+      "titulo": "San Juan de la Cruz: los poemas que nacieron en una celda de Toledo",
+      "resumen": "Encerrado en una celda de Toledo, un fraile compuso de memoria algunos de los poemas más altos de la lengua española.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Zurbar%C3%A1n%20%28atribuido%29-John%20of%20the%20Cross-1656.jpg?width=1200",
+      "archivo": "contenido/2026-12-07/literatura.md",
+      "asunto": "san-juan-cruz"
+    },
+    {
+      "fecha": "2026-12-07",
+      "tema": "musica",
+      "titulo": "Re",
+      "resumen": "Café Tacvba mezcló en 1994 punk, bolero, ska, norteño y rock en un disco que reinventó el rock mexicano.",
+      "imagen": "https://coverartarchive.org/release-group/05548ae5-6e3d-3e7b-baee-5e03a80fe5d2/front-500",
+      "archivo": "contenido/2026-12-07/musica.md",
+      "subtitulo": "Café Tacvba",
+      "estilo": "Rock mexicano",
+      "asunto": "album-re"
+    },
+    {
+      "fecha": "2026-12-07",
+      "tema": "aprende-finanzas",
+      "titulo": "Dilución y acreción por acción en una fusión",
+      "subtitulo": "Accretion and dilution analysis",
+      "estilo": "Fusiones y adquisiciones",
+      "resumen": "Si una empresa compra otra pagando con acciones, ¿sube o baja el beneficio por acción de sus accionistas? Depende de los PER de ambas.",
+      "asunto": "fin-dilucion-y-acrecion-por-accion-en-una-fusion",
+      "archivo": "contenido/2026-12-07/aprende-finanzas.md"
+    },
+    {
       "fecha": "2026-12-06",
       "tema": "economia",
       "titulo": "El Gobierno propone recortar los cargos de la luz un 5,65 % y la CNMC los peajes un 3,7 % para 2027",

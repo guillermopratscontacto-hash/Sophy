@@ -1,5 +1,3 @@
-<!-- resumen: Si una empresa compra otra pagando con acciones, ¿sube o baja el beneficio por acción de sus accionistas? Depende de los PER de ambas. -->
-
 ## Dilución y acreción por acción en una fusión
 
 ### Accretion and dilution analysis

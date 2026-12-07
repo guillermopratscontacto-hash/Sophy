@@ -1,5 +1,3 @@
-<!-- resumen: La mañana del 7 de diciembre de 1941, aviones japoneses atacaron la flota estadounidense en Hawái. Estados Unidos entró en la guerra. -->
-
 ## Pearl Harbor: el ataque por sorpresa que llevó a Estados Unidos a la Segunda Guerra Mundial
 
 *Hawái, 7 de diciembre de 1941*

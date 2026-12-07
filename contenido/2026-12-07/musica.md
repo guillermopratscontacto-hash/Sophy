@@ -1,5 +1,3 @@
-<!-- resumen: Café Tacvba mezcló en 1994 punk, bolero, ska, norteño y rock en un disco que reinventó el rock mexicano. -->
-
 ## Re
 
 ### Café Tacvba

@@ -1,5 +1,3 @@
-<!-- resumen: Leones que rugen, saltan y mueren atravesados por flechas: los relieves de Nínive son la cumbre del arte asirio y una lección de poder. -->
-
 ## La caza de leones de Asurbanipal: el rey asirio y las fieras de piedra
 
 *Nínive (actual Irak), hacia 645-635 a. C.*

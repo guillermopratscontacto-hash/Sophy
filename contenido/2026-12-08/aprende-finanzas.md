@@ -1,5 +1,3 @@
-<!-- resumen: Las agencias de rating dividen la deuda en dos mundos. Pasar de uno a otro cambia quién puede comprar los bonos y cuánto cuesta financiarse. -->
-
 ## Bonos high yield frente a grado de inversión
 
 ### High yield versus investment grade

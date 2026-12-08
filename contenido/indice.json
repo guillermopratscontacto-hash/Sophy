@@ -93,6 +93,78 @@
   ],
   "entradas": [
     {
+      "fecha": "2026-12-08",
+      "tema": "economia",
+      "titulo": "La Eurocámara respalda a Hernández de Cos para presidir el BCE con 41 votos a favor",
+      "resumen": "La comisión de Economía de la Eurocámara avala por 41 votos a favor a Hernández de Cos como próximo presidente del BCE.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Visit%20of%20Christine%20Lagarde%2C%20President%20of%20the%20European%20Central%20Bank%20%28ECB%29%2C%20to%20the%20European%20Commission%20%28P-067330-00-07%29.jpg?width=1200",
+      "archivo": "contenido/2026-12-08/economia.md"
+    },
+    {
+      "fecha": "2026-12-08",
+      "tema": "politica-espanola",
+      "titulo": "El Gobierno en funciones rechaza las exigencias «ilegales» del PP para el traspaso de poderes",
+      "resumen": "El PP pide al Gobierno en funciones 93 puntos de información para el traspaso; Moncloa promete un relevo «ejemplar» pero rechaza lo «ilegal».",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Congreso%20de%20los%20Diputados%20-%20Madrid%2001.jpg?width=1200",
+      "archivo": "contenido/2026-12-08/politica-espanola.md"
+    },
+    {
+      "fecha": "2026-12-08",
+      "tema": "politica-internacional",
+      "titulo": "AfD aspira a gobernar Sajonia-Anhalt en una votación clave con el cordón sanitario en entredicho",
+      "resumen": "AfD roza su primer gobierno regional desde el nazismo: el martes se vota a Siegmund en Sajonia-Anhalt con el cordón sanitario debilitado.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/2019-09-27%2017-45%20G90T3345%20AL%20Commons%20Landtag.jpg?width=1200",
+      "archivo": "contenido/2026-12-08/politica-internacional.md"
+    },
+    {
+      "fecha": "2026-12-08",
+      "tema": "arte",
+      "titulo": "La caza de leones de Asurbanipal: el rey asirio y las fieras de piedra",
+      "resumen": "Leones que rugen, saltan y mueren atravesados por flechas: los relieves de Nínive son la cumbre del arte asirio y una lección de poder.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Exhibition%20I%20am%20Ashurbanipal%20king%20of%20the%20world%2C%20king%20of%20Assyria%2C%20British%20Museum%20%2845972455081%29.jpg?width=1200",
+      "archivo": "contenido/2026-12-08/arte.md",
+      "asunto": "caza-leones-asurbanipal"
+    },
+    {
+      "fecha": "2026-12-08",
+      "tema": "historia",
+      "titulo": "Juana de Arco: la campesina que cambió el rumbo de la guerra de los Cien Años",
+      "resumen": "Una campesina de 17 años convenció al heredero de Francia para que le diera un ejército. Liberó Orleans y murió en la hoguera a los 19.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Joan%20of%20Arc%20miniature%20graded.jpg?width=1200",
+      "archivo": "contenido/2026-12-08/historia.md",
+      "asunto": "juana-arco"
+    },
+    {
+      "fecha": "2026-12-08",
+      "tema": "literatura",
+      "titulo": "«El extranjero»: el hombre que no lloró en el entierro de su madre",
+      "resumen": "«Hoy ha muerto mamá. O quizás ayer, no lo sé»: con esta frase empieza «El extranjero», la novela de Camus sobre el absurdo.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Albert%20Camus%2C%20gagnant%20de%20prix%20Nobel%2C%20portrait%20en%20buste%2C%20pos%C3%A9%20au%20bureau%2C%20faisant%20face%20%C3%A0%20gauche%2C%20cigarette%20de%20tabagisme.jpg?width=1200",
+      "archivo": "contenido/2026-12-08/literatura.md",
+      "asunto": "el-extranjero"
+    },
+    {
+      "fecha": "2026-12-08",
+      "tema": "musica",
+      "titulo": "A Night at the Opera",
+      "resumen": "Ópera, hard rock, música de cabaret y una canción de seis minutos que lo cambió todo: Queen jugó a todo en «A Night at the Opera».",
+      "imagen": "https://coverartarchive.org/release-group/6b47c9a0-b9e1-3df9-a5e8-50a6ce0dbdbd/front-500",
+      "archivo": "contenido/2026-12-08/musica.md",
+      "subtitulo": "Queen",
+      "estilo": "Rock",
+      "asunto": "album-a-night-at-the-opera"
+    },
+    {
+      "fecha": "2026-12-08",
+      "tema": "aprende-finanzas",
+      "titulo": "Bonos high yield frente a grado de inversión",
+      "subtitulo": "High yield versus investment grade",
+      "estilo": "Crédito",
+      "resumen": "Las agencias de rating dividen la deuda en dos mundos. Pasar de uno a otro cambia quién puede comprar los bonos y cuánto cuesta financiarse.",
+      "asunto": "fin-bonos-high-yield-frente-a-grado-de-inversion",
+      "archivo": "contenido/2026-12-08/aprende-finanzas.md"
+    },
+    {
       "fecha": "2026-12-07",
       "tema": "economia",
       "titulo": "Argentina cae de nuevo en recesión con una inflación del 33 % y 32.429 empresas cerradas desde 2023",

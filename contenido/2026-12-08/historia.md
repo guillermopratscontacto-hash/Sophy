@@ -1,5 +1,3 @@
-<!-- resumen: Una campesina de 17 años convenció al heredero de Francia para que le diera un ejército. Liberó Orleans y murió en la hoguera a los 19. -->
-
 ## Juana de Arco: la campesina que cambió el rumbo de la guerra de los Cien Años
 
 *Francia, 1429-1431*

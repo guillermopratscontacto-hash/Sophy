@@ -1,5 +1,3 @@
-<!-- resumen: «Hoy ha muerto mamá. O quizás ayer, no lo sé»: con esta frase empieza «El extranjero», la novela de Camus sobre el absurdo. -->
-
 ## «El extranjero»: el hombre que no lloró en el entierro de su madre
 
 *Argelia y Francia, 1942*

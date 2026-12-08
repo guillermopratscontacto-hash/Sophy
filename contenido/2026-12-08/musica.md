@@ -1,5 +1,3 @@
-<!-- resumen: Ópera, hard rock, música de cabaret y una canción de seis minutos que lo cambió todo: Queen jugó a todo en «A Night at the Opera». -->
-
 ## A Night at the Opera
 
 ### Queen

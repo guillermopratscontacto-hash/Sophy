@@ -140,6 +140,14 @@ if (typeof document !== "undefined") (function () {
     aFecha(texto).toLocaleDateString("es-ES", { weekday: "long", day: "numeric", month: "long" });
   const fechaCorta = (texto) => aFecha(texto).toLocaleDateString("es-ES", { day: "numeric", month: "long", year: "numeric" });
 
+  // Secciones ocultas en la barra de secciones y en la portada (no en la Biblioteca ni en el buscador),
+  // porque la rutina diaria está en pausa. Nada se borra: para volver a mostrarlas, deja la lista vacía.
+  const OCULTAS = new Set(["news", "economia", "politica-espanola", "politica-internacional", "internacional", "politica-monetaria", "fusiones"]);
+  const temasVisibles = () =>
+    indice.temas
+      .filter((t) => !OCULTAS.has(t.id))
+      .map((t) => (t.subsecciones ? { ...t, subsecciones: t.subsecciones.filter((s) => !OCULTAS.has(s.id)) } : t));
+
   // Secciones finales (las que tienen contenido), con su sección madre si la hay.
   const hojas = () => indice.temas.flatMap((t) => (t.subsecciones ? t.subsecciones.map((s) => ({ ...s, padre: t.id })) : [t]));
   const temaDe = (id) => hojas().find((t) => t.id === id) || indice.temas.find((t) => t.id === id) || { id, nombre: id };
@@ -167,13 +175,13 @@ if (typeof document !== "undefined") (function () {
 
   function pintarSecciones(activa) {
     const raiz = temaDe(activa).padre || activa;
-    $secciones.innerHTML = indice.temas
+    $secciones.innerHTML = temasVisibles()
       .map((t) => {
         return `<a class="sec${t.id === raiz ? " activa" : ""}" href="#/seccion/${enc(t.id)}"${t.id === raiz ? ' aria-current="page"' : ""}>${esc(t.nombre)}</a>`;
       })
       .join("");
     // Segunda fila fija, bajo las secciones: las subsecciones de la sección en la que se está.
-    const madre = indice.temas.find((t) => t.id === raiz && t.subsecciones);
+    const madre = temasVisibles().find((t) => t.id === raiz && t.subsecciones);
     const $subbarra = $("subbarra");
     $subbarra.hidden = !madre;
     document.body.classList.toggle("con-subbarra", Boolean(madre));
@@ -398,7 +406,7 @@ if (typeof document !== "undefined") (function () {
       ? `Llevas una racha de ${plural(n, "día", "días")}. Completa una sección hoy para mantenerla.`
       : "Completa una sección hoy y empieza tu racha.";
 
-    const todas = recientes(indice.entradas);
+    const todas = recientes(indice.entradas.filter((e) => !OCULTAS.has(e.tema)));
     const ultima = todas.length ? todas[0].fecha : null;
     const orden = hojas().map((t) => t.id);
     const edicion = todas.filter((e) => e.fecha === ultima).sort((a, b) => orden.indexOf(a.tema) - orden.indexOf(b.tema));
@@ -425,7 +433,7 @@ if (typeof document !== "undefined") (function () {
 
     // Sección con subsecciones (News, Cultura): todo lo publicado, en un listado por días.
     if (tema.subsecciones) {
-      const ids = tema.subsecciones.map((sub) => sub.id);
+      const ids = tema.subsecciones.map((sub) => sub.id).filter((s) => !OCULTAS.has(s));
       const entradas = indice.entradas.filter((e) => ids.includes(e.tema));
       const fechas = [...new Set(entradas.map((e) => e.fecha))].sort().reverse().slice(0, 30);
       const listado = fechas

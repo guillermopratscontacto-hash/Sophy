@@ -93,6 +93,1110 @@
   ],
   "entradas": [
     {
+      "fecha": "2026-12-31",
+      "tema": "arte",
+      "titulo": "«La edad madura»: la escultura en la que Camille Claudel contó su ruptura con Rodin",
+      "resumen": "Una joven de rodillas suplica a un hombre que se aleja con una anciana: Camille Claudel esculpió su ruptura con Rodin y el paso del tiempo.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Camille%20Claudel.-%20L%E2%80%99%C3%82ge%20m%C3%BBr%20ou%20La%20Destin%C3%A9e%2C%201899%2C%20bronze%20%283%29.jpg?width=1200",
+      "archivo": "contenido/2026-12-31/arte.md",
+      "asunto": "edad-madura-claudel"
+    },
+    {
+      "fecha": "2026-12-31",
+      "tema": "historia",
+      "titulo": "El calendario gregoriano: el año en que octubre perdió diez días",
+      "resumen": "En octubre de 1582 se saltaron diez días de golpe: el papa Gregorio XIII reformó el calendario para corregir un desfase de siglos.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Ritratto%20di%20Gregorio%20XIII%20-%20Passarotti.jpg?width=1200",
+      "archivo": "contenido/2026-12-31/historia.md",
+      "asunto": "calendario-gregoriano"
+    },
+    {
+      "fecha": "2026-12-31",
+      "tema": "literatura",
+      "titulo": "«La ciudad y los perros»: la novela de Vargas Llosa que los militares quemaron",
+      "resumen": "Cadetes que se humillan en un colegio militar de Lima: la primera novela de Vargas Llosa fue quemada por los militares y lo hizo famoso.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Mario%20Vargas%20Llosa%20LCCN2020733847%20%28cropped%29.png?width=1200",
+      "archivo": "contenido/2026-12-31/literatura.md",
+      "asunto": "ciudad-perros"
+    },
+    {
+      "fecha": "2026-12-31",
+      "tema": "musica",
+      "titulo": "Songs for the Deaf",
+      "resumen": "Un viaje en coche por el desierto de California con la radio encendida: el disco más potente de Queens of the Stone Age, con Dave Grohl a la batería.",
+      "imagen": "https://coverartarchive.org/release-group/cbffb669-c390-3a4d-b46f-1be8ea934b03/front-500",
+      "archivo": "contenido/2026-12-31/musica.md",
+      "subtitulo": "Queens of the Stone Age",
+      "estilo": "Stoner rock",
+      "asunto": "album-songs-for-the-deaf"
+    },
+    {
+      "fecha": "2026-12-31",
+      "tema": "aprende-finanzas",
+      "titulo": "Hipótesis de mercados adaptativos",
+      "subtitulo": "Adaptive markets hypothesis",
+      "estilo": "Teoría de mercados",
+      "resumen": "Los mercados no son siempre eficientes ni siempre irracionales: evolucionan. La hipótesis de Andrew Lo intenta reconciliar ambas visiones.",
+      "asunto": "fin-hipotesis-de-mercados-adaptativos",
+      "archivo": "contenido/2026-12-31/aprende-finanzas.md"
+    },
+    {
+      "fecha": "2026-12-30",
+      "tema": "arte",
+      "titulo": "«Carlos V en Mühlberg»: el retrato que inventó la imagen del emperador",
+      "resumen": "Un emperador a caballo, solo, con la lanza en ristre: Tiziano creó en Augsburgo el modelo del retrato ecuestre de poder.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Carlos%20V%20en%20M%C3%BChlberg%2C%20by%20Titian%2C%20from%20Prado%20in%20Google%20Earth.jpg?width=1200",
+      "archivo": "contenido/2026-12-30/arte.md",
+      "asunto": "carlos-v-muhlberg"
+    },
+    {
+      "fecha": "2026-12-30",
+      "tema": "historia",
+      "titulo": "Teotihuacán: la gran ciudad de Mesoamérica que los mexicas encontraron en ruinas",
+      "resumen": "Hace casi 2.000 años, Teotihuacán fue una de las mayores ciudades del mundo. Los mexicas la encontraron en ruinas y la llamaron «lugar de los dioses».",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/ZA77%20Teotihuac%C3%A1n%20edo%20de%20mex%20Herberto%20de%20la%20rosa.jpg?width=1200",
+      "archivo": "contenido/2026-12-30/historia.md",
+      "asunto": "teotihuacan"
+    },
+    {
+      "fecha": "2026-12-30",
+      "tema": "literatura",
+      "titulo": "«El conde de Montecristo»: la venganza más famosa de la literatura",
+      "resumen": "Traicionado y encerrado catorce años en una fortaleza, Edmundo Dantès vuelve rico y con otro nombre para vengarse: el gran folletín de Dumas.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Louis%20Fran%C3%A7ais-Dant%C3%A8s%20sur%20son%20rocher.jpg?width=1200",
+      "archivo": "contenido/2026-12-30/literatura.md",
+      "asunto": "conde-montecristo"
+    },
+    {
+      "fecha": "2026-12-30",
+      "tema": "musica",
+      "titulo": "Brothers in Arms",
+      "resumen": "Uno de los primeros discos grabados en digital y el primero en vender un millón de CD: Dire Straits y la guitarra elegante de Mark Knopfler.",
+      "imagen": "https://coverartarchive.org/release-group/b02f651e-32a1-30ae-bc23-070b59170278/front-500",
+      "archivo": "contenido/2026-12-30/musica.md",
+      "subtitulo": "Dire Straits",
+      "estilo": "Rock",
+      "asunto": "album-brothers-in-arms"
+    },
+    {
+      "fecha": "2026-12-30",
+      "tema": "aprende-finanzas",
+      "titulo": "Valor intrínseco en seguros de vida (embedded value)",
+      "subtitulo": "Embedded value in life insurance",
+      "estilo": "Seguros",
+      "resumen": "Una póliza de vida genera beneficios durante décadas. El embedded value intenta medir hoy el valor de esos beneficios futuros para el accionista.",
+      "asunto": "fin-valor-intrinseco-en-seguros-de-vida-embedded-val",
+      "archivo": "contenido/2026-12-30/aprende-finanzas.md"
+    },
+    {
+      "fecha": "2026-12-29",
+      "tema": "arte",
+      "titulo": "«Los embajadores»: la calavera escondida en el retrato de Holbein",
+      "resumen": "Dos diplomáticos, un estante lleno de instrumentos y una calavera deformada que solo se ve de lado: el gran enigma de Holbein.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Hans%20Holbein%20the%20Younger%20-%20The%20Ambassadors%20-%20Google%20Art%20Project.jpg?width=1200",
+      "archivo": "contenido/2026-12-29/arte.md",
+      "asunto": "embajadores-holbein"
+    },
+    {
+      "fecha": "2026-12-29",
+      "tema": "historia",
+      "titulo": "La fiebre del oro de California: el hallazgo que transformó el oeste de Estados Unidos",
+      "resumen": "En 1848, un carpintero encontró pepitas de oro en un río de California. En pocos años llegaron unas 300.000 personas de todo el mundo.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/California%20gold%20miners%20with%20long%20tom.jpg?width=1200",
+      "archivo": "contenido/2026-12-29/historia.md",
+      "asunto": "fiebre-oro-california"
+    },
+    {
+      "fecha": "2026-12-29",
+      "tema": "literatura",
+      "titulo": "Miguel Hernández: el poeta pastor de «El rayo que no cesa»",
+      "resumen": "Pastor de cabras, autodidacta y poeta extraordinario: Miguel Hernández escribió sus mejores versos entre el amor, la guerra y la cárcel.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Miguel%20hernandez.jpg?width=1200",
+      "archivo": "contenido/2026-12-29/literatura.md",
+      "asunto": "miguel-hernandez"
+    },
+    {
+      "fecha": "2026-12-29",
+      "tema": "musica",
+      "titulo": "Siamese Dream",
+      "resumen": "Billy Corgan grabó casi todas las guitarras de un disco de capas infinitas: «Siamese Dream» es la cara luminosa del rock de los noventa.",
+      "imagen": "https://coverartarchive.org/release-group/a159e102-18bb-42ca-a59e-5f96a7eff241/front-500",
+      "archivo": "contenido/2026-12-29/musica.md",
+      "subtitulo": "The Smashing Pumpkins",
+      "estilo": "Rock alternativo",
+      "asunto": "album-siamese-dream"
+    },
+    {
+      "fecha": "2026-12-29",
+      "tema": "aprende-finanzas",
+      "titulo": "Hipótesis de inestabilidad financiera de Minsky",
+      "subtitulo": "Financial instability hypothesis",
+      "estilo": "Macroeconomía financiera",
+      "resumen": "La estabilidad engendra inestabilidad: Hyman Minsky explicó cómo los buenos tiempos llevan a endeudarse cada vez más hasta el crac.",
+      "asunto": "fin-hipotesis-de-inestabilidad-financiera-de-minsky",
+      "archivo": "contenido/2026-12-29/aprende-finanzas.md"
+    },
+    {
+      "fecha": "2026-12-28",
+      "tema": "arte",
+      "titulo": "«El sueño»: la selva imaginaria del aduanero Rousseau",
+      "resumen": "Una mujer en un sofá, en mitad de una selva con leones y una flautista: «El sueño» fue el último gran cuadro de Henri Rousseau.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Henri%20Rousseau%20-%20Le%20R%C3%AAve%20-%20Google%20Art%20Project.jpg?width=1200",
+      "archivo": "contenido/2026-12-28/arte.md",
+      "asunto": "sueno-rousseau"
+    },
+    {
+      "fecha": "2026-12-28",
+      "tema": "historia",
+      "titulo": "Sekigahara: la batalla que dio a los Tokugawa dos siglos y medio de poder en Japón",
+      "resumen": "En una mañana de niebla de 1600, la batalla de Sekigahara decidió quién gobernaría Japón. La familia Tokugawa mandó durante 268 años.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Sekigaharascreen.jpg?width=1200",
+      "archivo": "contenido/2026-12-28/historia.md",
+      "asunto": "sekigahara"
+    },
+    {
+      "fecha": "2026-12-28",
+      "tema": "literatura",
+      "titulo": "«Tirant lo Blanc»: la novela de caballerías que Cervantes salvó de la hoguera",
+      "resumen": "Cervantes la salvó de la quema en el «Quijote» y la llamó el mejor libro del mundo: «Tirant lo Blanc» es una novela de caballerías distinta.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Tirante%20el%20Blanco%201511.jpg?width=1200",
+      "archivo": "contenido/2026-12-28/literatura.md",
+      "asunto": "tirant-blanc"
+    },
+    {
+      "fecha": "2026-12-28",
+      "tema": "musica",
+      "titulo": "La canción de Juan Perro",
+      "resumen": "Radio Futura dejó atrás la movida y miró a la música negra y latina: «La canción de Juan Perro» es rock con raíces.",
+      "imagen": "https://coverartarchive.org/release-group/15e44143-06bc-319b-b18e-69c86aca4cc2/front-500",
+      "archivo": "contenido/2026-12-28/musica.md",
+      "subtitulo": "Radio Futura",
+      "estilo": "Rock",
+      "asunto": "album-la-cancion-de-juan-perro"
+    },
+    {
+      "fecha": "2026-12-28",
+      "tema": "aprende-finanzas",
+      "titulo": "Solvencia II y el capital de solvencia obligatorio",
+      "subtitulo": "Solvency II and the SCR",
+      "estilo": "Seguros",
+      "resumen": "Solvencia II obliga a las aseguradoras europeas a tener capital suficiente para sobrevivir a un año muy malo, de los que ocurren una vez cada 200 años.",
+      "asunto": "fin-solvencia-ii-y-el-capital-de-solvencia-obligator",
+      "archivo": "contenido/2026-12-28/aprende-finanzas.md"
+    },
+    {
+      "fecha": "2026-12-27",
+      "tema": "arte",
+      "titulo": "«Baile en el Moulin de la Galette»: la fiesta de domingo que pintó Renoir",
+      "resumen": "Un baile al aire libre en Montmartre, con manchas de sol que bailan sobre los vestidos: Renoir pintó la felicidad de un domingo parisino.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Renoir%2C%20Pierre-Auguste%20-%20Dance%20at%20Le%20Moulin%20de%20la%20Galette%2C%201876.jpg?width=1200",
+      "archivo": "contenido/2026-12-27/arte.md",
+      "asunto": "moulin-galette"
+    },
+    {
+      "fecha": "2026-12-27",
+      "tema": "historia",
+      "titulo": "El Titanic: el hundimiento que cambió la seguridad en el mar",
+      "resumen": "Era el barco más grande del mundo y se creía casi insumergible. En su viaje inaugural, en abril de 1912, chocó con un iceberg y se hundió.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/RMS%20Titanic%203%20%28cropped%20to%20ship%29.jpg?width=1200",
+      "archivo": "contenido/2026-12-27/historia.md",
+      "asunto": "titanic"
+    },
+    {
+      "fecha": "2026-12-27",
+      "tema": "literatura",
+      "titulo": "«Martín Fierro»: el canto del gaucho que se convirtió en poema nacional de Argentina",
+      "resumen": "Un gaucho perseguido por la injusticia canta su vida en la pampa: «Martín Fierro» es el poema nacional de Argentina.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/El%20gaucho%20martinfierro%201872.jpg?width=1200",
+      "archivo": "contenido/2026-12-27/literatura.md",
+      "asunto": "martin-fierro"
+    },
+    {
+      "fecha": "2026-12-27",
+      "tema": "musica",
+      "titulo": "Back in Black",
+      "resumen": "Cinco meses después de la muerte de su cantante, AC/DC grabó un disco negro como homenaje: uno de los más vendidos de la historia.",
+      "imagen": "https://coverartarchive.org/release-group/d3bc1a64-7561-3787-b680-0003aa50f8f1/front-500",
+      "archivo": "contenido/2026-12-27/musica.md",
+      "subtitulo": "AC/DC",
+      "estilo": "Hard rock",
+      "asunto": "album-back-in-black"
+    },
+    {
+      "fecha": "2026-12-27",
+      "tema": "aprende-finanzas",
+      "titulo": "Valoración de bancos: P/TBV y ROTE",
+      "subtitulo": "Bank valuation: P/TBV and ROTE",
+      "estilo": "Valoración",
+      "resumen": "Los bancos no se valoran como otras empresas: los inversores comparan su precio con el capital tangible y su rentabilidad sobre ese capital.",
+      "asunto": "fin-valoracion-de-bancos-p-tbv-y-rote",
+      "archivo": "contenido/2026-12-27/aprende-finanzas.md"
+    },
+    {
+      "fecha": "2026-12-26",
+      "tema": "arte",
+      "titulo": "«Paseo a orillas del mar»: la luz del Mediterráneo según Sorolla",
+      "resumen": "Dos mujeres de blanco pasean junto al mar de Valencia y el viento mueve sus velos: Sorolla pintó la luz como nadie.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Joaqu%C3%ADn%20Sorolla%20y%20Bastida%20-%20Strolling%20along%20the%20Seashore%20-%20Google%20Art%20Project.jpg?width=1200",
+      "archivo": "contenido/2026-12-26/arte.md",
+      "asunto": "paseo-sorolla"
+    },
+    {
+      "fecha": "2026-12-26",
+      "tema": "historia",
+      "titulo": "La disolución de la Unión Soviética: el final de una superpotencia",
+      "resumen": "El 25 de diciembre de 1991, Gorbachov dimitió y la bandera roja se arrió en el Kremlin. La Unión Soviética había dejado de existir.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/RIAN%20archive%20848095%20Signing%20the%20Agreement%20to%20eliminate%20the%20USSR%20and%20establish%20the%20Commonwealth%20of%20Independent%20States.jpg?width=1200",
+      "archivo": "contenido/2026-12-26/historia.md",
+      "asunto": "disolucion-urss"
+    },
+    {
+      "fecha": "2026-12-26",
+      "tema": "literatura",
+      "titulo": "«Nada»: la novela con la que una joven de 23 años sorprendió a la España de posguerra",
+      "resumen": "Una estudiante de 18 años llega a Barcelona tras la guerra y vive en un piso lleno de violencia: con «Nada», Carmen Laforet ganó el primer Nadal.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20Carmen%20Laforet.jpg?width=1200",
+      "archivo": "contenido/2026-12-26/literatura.md",
+      "asunto": "nada-laforet"
+    },
+    {
+      "fecha": "2026-12-26",
+      "tema": "musica",
+      "titulo": "In Absentia",
+      "resumen": "Steven Wilson unió el rock progresivo y el metal en canciones oscuras y bellas: «In Absentia» es el gran disco de Porcupine Tree.",
+      "imagen": "https://coverartarchive.org/release-group/94cfdc4c-5eb5-3b62-9dbe-8e051528c6e5/front-500",
+      "archivo": "contenido/2026-12-26/musica.md",
+      "subtitulo": "Porcupine Tree",
+      "estilo": "Rock progresivo",
+      "asunto": "album-in-absentia"
+    },
+    {
+      "fecha": "2026-12-26",
+      "tema": "aprende-finanzas",
+      "titulo": "Correlaciones en las crisis y límites de la diversificación",
+      "subtitulo": "Correlation breakdown in crises",
+      "estilo": "Gestión de riesgos",
+      "resumen": "Diversificar protege en tiempos normales. En las crisis, los activos tienden a caer a la vez justo cuando más falta haría que no lo hicieran.",
+      "asunto": "fin-correlaciones-en-las-crisis-y-limites-de-la-diversificacion",
+      "archivo": "contenido/2026-12-26/aprende-finanzas.md"
+    },
+    {
+      "fecha": "2026-12-25",
+      "tema": "arte",
+      "titulo": "«Las tres Gracias»: el cuadro que Rubens guardó para sí",
+      "resumen": "Tres mujeres desnudas que se abrazan en un jardín: Rubens las pintó al final de su vida y nunca quiso venderlas.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Three%20Graces%2C%20by%20Peter%20Paul%20Rubens%2C%20from%20Prado%20in%20Google%20Earth.jpg?width=1200",
+      "archivo": "contenido/2026-12-25/arte.md",
+      "asunto": "tres-gracias-rubens"
+    },
+    {
+      "fecha": "2026-12-25",
+      "tema": "historia",
+      "titulo": "Carlomagno: el rey de los francos coronado emperador en la Navidad del año 800",
+      "resumen": "El día de Navidad del año 800, el papa León III coronó a Carlomagno emperador en Roma. Nacía la idea de un imperio cristiano en Occidente.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Raphael-%20Coronation%20of%20Charlemagne%202.jpg?width=1200",
+      "archivo": "contenido/2026-12-25/historia.md",
+      "asunto": "carlomagno"
+    },
+    {
+      "fecha": "2026-12-25",
+      "tema": "literatura",
+      "titulo": "«Beowulf»: el héroe y los monstruos del gran poema anglosajón",
+      "resumen": "Un héroe que lucha contra un monstruo, su madre y un dragón: «Beowulf», el gran poema anglosajón, sobrevivió en un único manuscrito chamuscado.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Beowulf%20Cotton%20MS%20Vitellius%20A%20XV%20f.%20132r.jpg?width=1200",
+      "archivo": "contenido/2026-12-25/literatura.md",
+      "asunto": "beowulf"
+    },
+    {
+      "fecha": "2026-12-25",
+      "tema": "musica",
+      "titulo": "Ten",
+      "resumen": "El debut de Pearl Jam, grabado en Seattle en 1991, convirtió el duelo y la rabia en himnos del grunge con la voz de Eddie Vedder.",
+      "imagen": "https://coverartarchive.org/release-group/cea5d18a-1924-3cda-bebc-38933834b25d/front-500",
+      "archivo": "contenido/2026-12-25/musica.md",
+      "subtitulo": "Pearl Jam",
+      "estilo": "Grunge",
+      "asunto": "album-ten"
+    },
+    {
+      "fecha": "2026-12-25",
+      "tema": "aprende-finanzas",
+      "titulo": "Covenants y diseño de la deuda apalancada",
+      "subtitulo": "Leveraged loan covenants",
+      "estilo": "Crédito",
+      "resumen": "Las cláusulas de los préstamos limitan lo que puede hacer una empresa endeudada. Su relajación en los últimos años preocupa a los supervisores.",
+      "asunto": "fin-covenants-y-diseno-de-la-deuda-apalancada",
+      "archivo": "contenido/2026-12-25/aprende-finanzas.md"
+    },
+    {
+      "fecha": "2026-12-24",
+      "tema": "arte",
+      "titulo": "La capilla Scrovegni: el cielo azul donde Giotto pintó la Navidad",
+      "resumen": "Una capilla entera cubierta de azul y de escenas de la vida de Cristo: con los frescos de Padua, Giotto abrió el camino a la pintura moderna.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Padova%20Cappella%20degli%20Scrovegni%20Innen%20Langhaus%20West%205.jpg?width=1200",
+      "archivo": "contenido/2026-12-24/arte.md",
+      "asunto": "capilla-scrovegni"
+    },
+    {
+      "fecha": "2026-12-24",
+      "tema": "historia",
+      "titulo": "La tregua de Navidad de 1914: cuando los soldados dejaron de disparar",
+      "resumen": "En la Navidad de 1914, en varios puntos del frente occidental, soldados enemigos salieron de las trincheras para cantar, charlar e intercambiar regalos.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Christmas%20Truce%20on%20the%20Western%20Front%2C%201914%20Q50720.jpg?width=1200",
+      "archivo": "contenido/2026-12-24/historia.md",
+      "asunto": "tregua-navidad"
+    },
+    {
+      "fecha": "2026-12-24",
+      "tema": "literatura",
+      "titulo": "«Platero y yo»: el burro de Moguer que Juan Ramón Jiménez convirtió en poesía",
+      "resumen": "Un poeta y un burro pequeño y peludo pasean por Moguer: «Platero y yo» es la prosa poética más leída de la lengua española.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Primera%20edicion%20de%201914%20de%20PLATERO%20Y%20YO.JPG?width=1200",
+      "archivo": "contenido/2026-12-24/literatura.md",
+      "asunto": "platero-yo"
+    },
+    {
+      "fecha": "2026-12-24",
+      "tema": "musica",
+      "titulo": "Is This It",
+      "resumen": "Once canciones breves y guitarras secas: The Strokes devolvieron el rock de garaje a la primera línea con su debut de 2001.",
+      "imagen": "https://coverartarchive.org/release-group/efea26d1-a016-30f6-b8e2-bc8c02336b0a/front-500",
+      "archivo": "contenido/2026-12-24/musica.md",
+      "subtitulo": "The Strokes",
+      "estilo": "Indie rock",
+      "asunto": "album-is-this-it"
+    },
+    {
+      "fecha": "2026-12-24",
+      "tema": "aprende-finanzas",
+      "titulo": "Valoración de bonos convertibles",
+      "subtitulo": "Convertible bond valuation",
+      "estilo": "Derivados",
+      "resumen": "Un bono convertible es un bono y una opción a la vez: paga intereses y permite convertirse en acciones si la empresa va bien.",
+      "asunto": "fin-valoracion-de-bonos-convertibles",
+      "archivo": "contenido/2026-12-24/aprende-finanzas.md"
+    },
+    {
+      "fecha": "2026-12-23",
+      "tema": "arte",
+      "titulo": "Los dioses del viento y del trueno: el biombo dorado de Tawaraya Sōtatsu",
+      "resumen": "Dos dioses que flotan sobre un fondo de oro: el pintor japonés Sōtatsu convirtió el viento y el trueno en una obra de diseño perfecto.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Wind%20God%20and%20Thunder%20God%20Screens%20by%20Tawaraya%20Sotatsu%20hi-res.png?width=1200",
+      "archivo": "contenido/2026-12-23/arte.md",
+      "asunto": "dioses-viento-trueno"
+    },
+    {
+      "fecha": "2026-12-23",
+      "tema": "historia",
+      "titulo": "La partición de la India: la independencia que dividió un subcontinente",
+      "resumen": "En agosto de 1947, la India y Pakistán nacieron como Estados independientes. La partición provocó una de las mayores migraciones de la historia.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Columns%20of%20refugees%20from%20West%20Punjab.jpg?width=1200",
+      "archivo": "contenido/2026-12-23/historia.md",
+      "asunto": "particion-india"
+    },
+    {
+      "fecha": "2026-12-23",
+      "tema": "literatura",
+      "titulo": "«Cuento de Navidad»: los fantasmas que cambiaron a Ebenezer Scrooge",
+      "resumen": "Un avaro que odia la Navidad recibe en una noche la visita de cuatro fantasmas: Dickens escribió en seis semanas su relato más querido.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Charles%20Dickens-A%20Christmas%20Carol-Cloth-First%20Edition%201843.jpg?width=1200",
+      "archivo": "contenido/2026-12-23/literatura.md",
+      "asunto": "cuento-navidad"
+    },
+    {
+      "fecha": "2026-12-23",
+      "tema": "musica",
+      "titulo": "Hotel California",
+      "resumen": "Un hotel en el que puedes registrarte pero nunca marcharte: los Eagles retrataron en 1976 el lado oscuro del sueño californiano.",
+      "imagen": "https://coverartarchive.org/release-group/836f349a-0434-3e8b-a0bc-261f77a9f99c/front-500",
+      "archivo": "contenido/2026-12-23/musica.md",
+      "subtitulo": "Eagles",
+      "estilo": "Rock",
+      "asunto": "album-hotel-california"
+    },
+    {
+      "fecha": "2026-12-23",
+      "tema": "aprende-finanzas",
+      "titulo": "Dinámica de la deuda pública: la diferencia r − g",
+      "subtitulo": "Debt dynamics and r minus g",
+      "estilo": "Macroeconomía",
+      "resumen": "La deuda pública se estabiliza o se dispara según la diferencia entre el tipo de interés que se paga y el crecimiento de la economía.",
+      "asunto": "fin-dinamica-de-la-deuda-publica-la-diferencia-r-g",
+      "archivo": "contenido/2026-12-23/aprende-finanzas.md"
+    },
+    {
+      "fecha": "2026-12-22",
+      "tema": "arte",
+      "titulo": "«A lo largo del río durante el festival Qingming»: la ciudad china que cabe en un rollo",
+      "resumen": "Un rollo de cinco metros con más de 800 personas: el «Qingming» es un viaje por la vida de una gran ciudad china de hace nueve siglos.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Bianjing%20city%20gate.JPG?width=1200",
+      "archivo": "contenido/2026-12-22/arte.md",
+      "asunto": "qingming"
+    },
+    {
+      "fecha": "2026-12-22",
+      "tema": "historia",
+      "titulo": "El desembarco de Normandía: el día D que abrió el frente occidental",
+      "resumen": "El 6 de junio de 1944, más de 150.000 soldados aliados desembarcaron en las playas de Normandía. Fue el comienzo del fin de la Alemania nazi.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Into%20the%20Jaws%20of%20Death%2023-0455M%20edit.jpg?width=1200",
+      "archivo": "contenido/2026-12-22/historia.md",
+      "asunto": "desembarco-normandia"
+    },
+    {
+      "fecha": "2026-12-22",
+      "tema": "literatura",
+      "titulo": "«Sueño en el pabellón rojo»: la gran novela clásica de China",
+      "resumen": "Más de cuatrocientos personajes en una mansión de Pekín: «Sueño en el pabellón rojo» es la gran novela clásica china y un mundo entero.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/%22At%20the%20Green%20Bower%20Hermitage%20Miaoyu%20asks%20the%20planchette%20%28fuji%29%20about%20a%20Jade%22%20%28%E6%A0%8A%E7%BF%A0%E5%BA%B5%E5%A6%99%E7%8E%89%E6%89%B6%E4%B9%A9%E7%8E%89%29%20-%20scene%20from%20Dream%20of%20the%20Red%20Chamber.%2019th%20century%20painting%20by%20Sun%20Wen.png?width=1200",
+      "archivo": "contenido/2026-12-22/literatura.md",
+      "asunto": "pabellon-rojo"
+    },
+    {
+      "fecha": "2026-12-22",
+      "tema": "musica",
+      "titulo": "Images and Words",
+      "resumen": "Virtuosismo, melodías heredadas del hard rock y canciones épicas: «Images and Words» situó a Dream Theater en la cima del metal progresivo.",
+      "imagen": "https://coverartarchive.org/release-group/ee30c026-b4f4-3e2a-94cf-7e586f1ccae0/front-500",
+      "archivo": "contenido/2026-12-22/musica.md",
+      "subtitulo": "Dream Theater",
+      "estilo": "Metal progresivo",
+      "asunto": "album-images-and-words"
+    },
+    {
+      "fecha": "2026-12-22",
+      "tema": "aprende-finanzas",
+      "titulo": "Dark pools y fragmentación de la liquidez",
+      "subtitulo": "Dark pools and liquidity fragmentation",
+      "estilo": "Microestructura",
+      "resumen": "Buena parte de las acciones se negocian fuera de las bolsas, en plataformas donde las órdenes no se ven. Ventajas y riesgos de los dark pools.",
+      "asunto": "fin-dark-pools-y-fragmentacion-de-la-liquidez",
+      "archivo": "contenido/2026-12-22/aprende-finanzas.md"
+    },
+    {
+      "fecha": "2026-12-21",
+      "tema": "arte",
+      "titulo": "«Composición VIII»: la pintura como una partitura, según Kandinsky",
+      "resumen": "Círculos, triángulos y líneas que parecen sonar: Kandinsky quiso que la pintura funcionara como la música, sin representar nada.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Wassily%20Kandinsky%20Composition%20VIII.jpg?width=1200",
+      "archivo": "contenido/2026-12-21/arte.md",
+      "asunto": "composicion-kandinsky"
+    },
+    {
+      "fecha": "2026-12-21",
+      "tema": "historia",
+      "titulo": "La escritura cuneiforme: cómo los sumerios inventaron la escritura en tablillas de arcilla",
+      "resumen": "Hace más de 5.000 años, en Mesopotamia, los sumerios empezaron a dejar marcas en tablillas de arcilla para contar cereal. Así nació la escritura.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Sumerian%20Cuneiform%20Clay%20Tablet%20%2828185865492%29.jpg?width=1200",
+      "archivo": "contenido/2026-12-21/historia.md",
+      "asunto": "cuneiforme"
+    },
+    {
+      "fecha": "2026-12-21",
+      "tema": "literatura",
+      "titulo": "Los «Rubaiyat» de Omar Jayam: el vino, el tiempo y la brevedad de la vida",
+      "resumen": "Cuartetas persas sobre el vino, el placer y la brevedad de la vida: los «Rubaiyat» de Omar Jayam conquistaron Occidente en el siglo XIX.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Houghton%20AC85%20M4977%20Zz878o%20-%20Rub%C3%A1iy%C3%A1t%2C%20cover.jpg?width=1200",
+      "archivo": "contenido/2026-12-21/literatura.md",
+      "asunto": "rubaiyat"
+    },
+    {
+      "fecha": "2026-12-21",
+      "tema": "musica",
+      "titulo": "Doolittle",
+      "resumen": "Gritos y susurros, guitarras ruidosas y melodías pop: los Pixies de Boston inventaron en «Doolittle» la fórmula del rock alternativo.",
+      "imagen": "https://coverartarchive.org/release-group/1aa41b19-5a72-341b-bd91-4cf61d1dab6b/front-500",
+      "archivo": "contenido/2026-12-21/musica.md",
+      "subtitulo": "Pixies",
+      "estilo": "Rock alternativo",
+      "asunto": "album-doolittle"
+    },
+    {
+      "fecha": "2026-12-21",
+      "tema": "aprende-finanzas",
+      "titulo": "Poison pill y defensas antiopa",
+      "subtitulo": "Poison pills and takeover defences",
+      "estilo": "Fusiones y adquisiciones",
+      "resumen": "La píldora venenosa permite a un consejo de administración frenar una opa hostil. Cómo funciona y por qué es tan discutida.",
+      "asunto": "fin-poison-pill-y-defensas-antiopa",
+      "archivo": "contenido/2026-12-21/aprende-finanzas.md"
+    },
+    {
+      "fecha": "2026-12-20",
+      "tema": "arte",
+      "titulo": "«La Trinidad» de Rubliov: tres ángeles en silencio alrededor de una mesa",
+      "resumen": "Tres ángeles alrededor de una mesa y un cáliz: el icono de Rubliov es la imagen más venerada del arte ruso y una lección de armonía.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Angelsatmamre-trinity-rublev-1410.jpg?width=1200",
+      "archivo": "contenido/2026-12-20/arte.md",
+      "asunto": "trinidad-rublev"
+    },
+    {
+      "fecha": "2026-12-20",
+      "tema": "historia",
+      "titulo": "La Constitución de Cádiz: «la Pepa», la primera constitución española",
+      "resumen": "En una ciudad sitiada por Napoleón, las Cortes de Cádiz aprobaron en 1812 la primera constitución española. Su vida fue breve, pero dejó huella.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Constitucion%20Cadiz%201812.png?width=1200",
+      "archivo": "contenido/2026-12-20/historia.md",
+      "asunto": "constitucion-cadiz"
+    },
+    {
+      "fecha": "2026-12-20",
+      "tema": "literatura",
+      "titulo": "«Kokoro»: la novela de Natsume Sōseki sobre la soledad en el Japón moderno",
+      "resumen": "Un estudiante, un maestro solitario y una larga carta con un secreto: «Kokoro» retrata el Japón que dejaba atrás su pasado.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Natsume%20Soseki%20photo.jpg?width=1200",
+      "archivo": "contenido/2026-12-20/literatura.md",
+      "asunto": "kokoro"
+    },
+    {
+      "fecha": "2026-12-20",
+      "tema": "musica",
+      "titulo": "Omega",
+      "resumen": "Un cantaor flamenco, un grupo de rock granadino y los poemas de Lorca: «Omega» fue un disco incomprendido que hoy es leyenda.",
+      "imagen": "https://coverartarchive.org/release-group/15cd32e1-8371-3681-9973-92bc9a2c03d1/front-500",
+      "archivo": "contenido/2026-12-20/musica.md",
+      "subtitulo": "Enrique Morente y Lagartija Nick",
+      "estilo": "Flamenco rock",
+      "asunto": "album-omega"
+    },
+    {
+      "fecha": "2026-12-20",
+      "tema": "aprende-finanzas",
+      "titulo": "Rentabilidad ponderada por tiempo frente a ponderada por dinero",
+      "subtitulo": "Time-weighted versus money-weighted return",
+      "estilo": "Gestión de carteras",
+      "resumen": "Dos inversores en el mismo fondo pueden obtener rentabilidades muy distintas según cuándo metieron y sacaron dinero. Dos formas de medirlo.",
+      "asunto": "fin-rentabilidad-ponderada-por-tiempo-frente-a-ponderada-por-dinero",
+      "archivo": "contenido/2026-12-20/aprende-finanzas.md"
+    },
+    {
+      "fecha": "2026-12-19",
+      "tema": "arte",
+      "titulo": "«Lluvia, vapor y velocidad»: el tren que Turner pintó en mitad de la tormenta",
+      "resumen": "Un tren surge de la tormenta sobre un puente del Támesis: Turner pintó la velocidad de la era industrial antes de que nadie supiera cómo hacerlo.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Rain%20Steam%20and%20Speed%20the%20Great%20Western%20Railway.jpg?width=1200",
+      "archivo": "contenido/2026-12-19/arte.md",
+      "asunto": "lluvia-vapor"
+    },
+    {
+      "fecha": "2026-12-19",
+      "tema": "historia",
+      "titulo": "Simón Bolívar: el Libertador y el sueño de una gran América unida",
+      "resumen": "Bolívar dirigió las guerras que liberaron del dominio español a cinco países sudamericanos, pero vio fracasar su sueño de una gran unión.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Sim%C3%B3n%20Bol%C3%ADvar.%20Toro%20Moreno%2C%20Luis.%201922%2C%20Legislative%20Palace%2C%20La%20Paz.png?width=1200",
+      "archivo": "contenido/2026-12-19/historia.md",
+      "asunto": "simon-bolivar"
+    },
+    {
+      "fecha": "2026-12-19",
+      "tema": "literatura",
+      "titulo": "«Eugenio Oneguin»: la novela en verso con la que Pushkin fundó la literatura rusa moderna",
+      "resumen": "Una novela entera escrita en estrofas de catorce versos: Pushkin creó con «Eugenio Oneguin» el gran clásico de la literatura rusa.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Eugene%20Onegin%20book%20edition.jpg?width=1200",
+      "archivo": "contenido/2026-12-19/literatura.md",
+      "asunto": "eugenio-oneguin"
+    },
+    {
+      "fecha": "2026-12-19",
+      "tema": "musica",
+      "titulo": "Harvest",
+      "resumen": "Grabado en un granero de California con la espalda maltrecha, «Harvest» llevó el folk rock de Neil Young al número uno.",
+      "imagen": "https://coverartarchive.org/release-group/b25419cf-71bf-3a54-8cd4-2161c61056a0/front-500",
+      "archivo": "contenido/2026-12-19/musica.md",
+      "subtitulo": "Neil Young",
+      "estilo": "Folk rock",
+      "asunto": "album-harvest"
+    },
+    {
+      "fecha": "2026-12-19",
+      "tema": "aprende-finanzas",
+      "titulo": "Recompras de acciones frente a dividendos",
+      "subtitulo": "Buybacks versus dividends",
+      "estilo": "Finanzas corporativas",
+      "resumen": "Repartir dividendos o recomprar acciones: dos formas de devolver dinero al accionista que, en teoría, son iguales y en la práctica no tanto.",
+      "asunto": "fin-recompras-de-acciones-frente-a-dividendos",
+      "archivo": "contenido/2026-12-19/aprende-finanzas.md"
+    },
+    {
+      "fecha": "2026-12-18",
+      "tema": "arte",
+      "titulo": "El caballo volador de Gansu: el galope de bronce que se apoya en una golondrina",
+      "resumen": "Un caballo de bronce que galopa apoyado en una golondrina: el hallazgo de una tumba china se convirtió en símbolo del turismo del país.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Gansu%20Museum%202007%20257.jpg?width=1200",
+      "archivo": "contenido/2026-12-18/arte.md",
+      "asunto": "caballo-gansu"
+    },
+    {
+      "fecha": "2026-12-18",
+      "tema": "historia",
+      "titulo": "Solimán el Magnífico: el sultán que llevó al Imperio otomano a su apogeo",
+      "resumen": "Bajo Solimán el Magnífico, el Imperio otomano llegó a las puertas de Viena y vivió su edad de oro en el derecho, la arquitectura y la poesía.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/EmperorSuleiman.jpg?width=1200",
+      "archivo": "contenido/2026-12-18/historia.md",
+      "asunto": "soliman"
+    },
+    {
+      "fecha": "2026-12-18",
+      "tema": "literatura",
+      "titulo": "«Beloved»: la novela de Toni Morrison sobre la memoria de la esclavitud",
+      "resumen": "Una antigua esclava que mató a su hija para que no fuera esclava y un fantasma que vuelve: «Beloved» es la gran novela de Toni Morrison.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Toni%20Morrison.jpg?width=1200",
+      "archivo": "contenido/2026-12-18/literatura.md",
+      "asunto": "beloved"
+    },
+    {
+      "fecha": "2026-12-18",
+      "tema": "musica",
+      "titulo": "Lateralus",
+      "resumen": "Ritmos imposibles, espirales y una canción construida sobre la sucesión de Fibonacci: Tool llevó el metal progresivo a otra dimensión.",
+      "imagen": "https://coverartarchive.org/release-group/02f79295-21e1-34cc-82f2-63219eec4f0a/front-500",
+      "archivo": "contenido/2026-12-18/musica.md",
+      "subtitulo": "Tool",
+      "estilo": "Metal progresivo",
+      "asunto": "album-lateralus"
+    },
+    {
+      "fecha": "2026-12-18",
+      "tema": "aprende-finanzas",
+      "titulo": "Sistema de reservas abundantes frente a reservas escasas",
+      "subtitulo": "Ample versus scarce reserves framework",
+      "estilo": "Política monetaria",
+      "resumen": "Antes de 2008, los bancos centrales controlaban los tipos ajustando la escasez de reservas. Ahora inundan el sistema y pagan intereses por ellas.",
+      "asunto": "fin-sistema-de-reservas-abundantes-frente-a-reservas",
+      "archivo": "contenido/2026-12-18/aprende-finanzas.md"
+    },
+    {
+      "fecha": "2026-12-17",
+      "tema": "arte",
+      "titulo": "«El columpio»: el juego galante que pintó Fragonard",
+      "resumen": "Una joven vuela en un columpio, pierde un zapato y un admirador la mira desde el suelo: el rococó en su versión más pícara.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Swing%20%28P430%29.jpg?width=1200",
+      "archivo": "contenido/2026-12-17/arte.md",
+      "asunto": "columpio-fragonard"
+    },
+    {
+      "fecha": "2026-12-17",
+      "tema": "historia",
+      "titulo": "Los hermanos Wright: los doce segundos que inauguraron la aviación",
+      "resumen": "El 17 de diciembre de 1903, en una playa de Carolina del Norte, un avión voló doce segundos. Comenzaba la era de la aviación.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/First%20flight2.jpg?width=1200",
+      "archivo": "contenido/2026-12-17/historia.md",
+      "asunto": "hermanos-wright"
+    },
+    {
+      "fecha": "2026-12-17",
+      "tema": "literatura",
+      "titulo": "Fernando Pessoa: el poeta que fue muchos poetas",
+      "resumen": "Un oficinista de Lisboa que escribía como si fuera muchos poetas distintos: Fernando Pessoa creó más de setenta autores imaginarios.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Pessoa%20chapeu.jpg?width=1200",
+      "archivo": "contenido/2026-12-17/literatura.md",
+      "asunto": "pessoa"
+    },
+    {
+      "fecha": "2026-12-17",
+      "tema": "musica",
+      "titulo": "Agila",
+      "resumen": "Desde Plasencia, Extremoduro grabó en 1996 su disco más exitoso: rock urbano, poesía callejera y la voz rota de Robe Iniesta.",
+      "imagen": "https://coverartarchive.org/release-group/2d9dcaa2-fb3f-3fbd-a62d-d2f4094adf5b/front-500",
+      "archivo": "contenido/2026-12-17/musica.md",
+      "subtitulo": "Extremoduro",
+      "estilo": "Rock",
+      "asunto": "album-agila"
+    },
+    {
+      "fecha": "2026-12-17",
+      "tema": "aprende-finanzas",
+      "titulo": "Titulización y transferencia del riesgo",
+      "subtitulo": "Securitization",
+      "estilo": "Crédito",
+      "resumen": "Convertir hipotecas o préstamos en bonos permite al banco prestar más y repartir el riesgo. Mal hecho, fue el detonante de la crisis de 2008.",
+      "asunto": "fin-titulizacion-y-transferencia-del-riesgo",
+      "archivo": "contenido/2026-12-17/aprende-finanzas.md"
+    },
+    {
+      "fecha": "2026-12-16",
+      "tema": "arte",
+      "titulo": "La Venus de Willendorf: una figura de 30.000 años que cabe en la palma de la mano",
+      "resumen": "Una figura de piedra que cabe en la mano y tiene unos 30.000 años: la Venus de Willendorf es uno de los primeros retratos del cuerpo humano.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Venus%20von%20Willendorf%2001.jpg?width=1200",
+      "archivo": "contenido/2026-12-16/arte.md",
+      "asunto": "venus-willendorf"
+    },
+    {
+      "fecha": "2026-12-16",
+      "tema": "historia",
+      "titulo": "El motín del té de Boston: la protesta que encendió la independencia de Estados Unidos",
+      "resumen": "En la noche del 16 de diciembre de 1773, colonos disfrazados arrojaron al mar 342 cajas de té en Boston. Fue el preludio de la independencia.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Boston%20Tea%20Party%20w.jpg?width=1200",
+      "archivo": "contenido/2026-12-16/historia.md",
+      "asunto": "motin-te-boston"
+    },
+    {
+      "fecha": "2026-12-16",
+      "tema": "literatura",
+      "titulo": "«El retrato de Dorian Gray»: la novela de Oscar Wilde que acabó en un juicio",
+      "resumen": "Un joven bello que no envejece mientras su retrato se corrompe: la única novela de Oscar Wilde fue usada contra él ante un tribunal.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Lippincott%20doriangray.jpg?width=1200",
+      "archivo": "contenido/2026-12-16/literatura.md",
+      "asunto": "dorian-gray"
+    },
+    {
+      "fecha": "2026-12-16",
+      "tema": "musica",
+      "titulo": "The Joshua Tree",
+      "resumen": "El desierto, los mitos y la política de Estados Unidos vistos por cuatro irlandeses: «The Joshua Tree» convirtió a U2 en el gran grupo de 1987.",
+      "imagen": "https://coverartarchive.org/release-group/6f3e9fa6-be7a-3de8-a2b2-2072ece8a54d/front-500",
+      "archivo": "contenido/2026-12-16/musica.md",
+      "subtitulo": "U2",
+      "estilo": "Rock",
+      "asunto": "album-the-joshua-tree"
+    },
+    {
+      "fecha": "2026-12-16",
+      "tema": "aprende-finanzas",
+      "titulo": "Teoría del almacenamiento y rendimiento de conveniencia",
+      "subtitulo": "Theory of storage and convenience yield",
+      "estilo": "Materias primas",
+      "resumen": "Por qué a veces compensa pagar más por tener el petróleo hoy que dentro de un mes: el rendimiento de conveniencia explica la curva de futuros.",
+      "asunto": "fin-teoria-del-almacenamiento-y-rendimiento-de-conve",
+      "archivo": "contenido/2026-12-16/aprende-finanzas.md"
+    },
+    {
+      "fecha": "2026-12-15",
+      "tema": "arte",
+      "titulo": "«Judith decapitando a Holofernes»: la violencia que pintó Artemisia Gentileschi",
+      "resumen": "Artemisia Gentileschi pintó a Judith matando a Holofernes con una fuerza que ningún pintor había mostrado. Su vida explica parte de esa furia.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Artemisia%20Gentileschi%20-%20Judith%20Beheading%20Holofernes%20-%20WGA8563.jpg?width=1200",
+      "archivo": "contenido/2026-12-15/arte.md",
+      "asunto": "judith-artemisia"
+    },
+    {
+      "fecha": "2026-12-15",
+      "tema": "historia",
+      "titulo": "La crisis de los misiles: los trece días en que el mundo rozó la guerra nuclear",
+      "resumen": "En octubre de 1962, el descubrimiento de misiles soviéticos en Cuba llevó al mundo más cerca que nunca de una guerra nuclear.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Cuban%20missiles.jpg?width=1200",
+      "archivo": "contenido/2026-12-15/historia.md",
+      "asunto": "crisis-misiles"
+    },
+    {
+      "fecha": "2026-12-15",
+      "tema": "literatura",
+      "titulo": "«La tierra baldía»: el poema de T. S. Eliot sobre una civilización en ruinas",
+      "resumen": "«Abril es el mes más cruel»: el poema de T. S. Eliot sobre una Europa en ruinas tras la Primera Guerra Mundial cambió la poesía del siglo XX.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/T.S.%20Eliot%2C%201923.JPG?width=1200",
+      "archivo": "contenido/2026-12-15/literatura.md",
+      "asunto": "tierra-baldia"
+    },
+    {
+      "fecha": "2026-12-15",
+      "tema": "musica",
+      "titulo": "Abraxas",
+      "resumen": "Guitarras latinas, percusión cubana y blues eléctrico: el segundo disco de Santana definió el rock latino en 1970.",
+      "imagen": "https://coverartarchive.org/release-group/43424c73-fc58-36b0-b9cf-f8b057ac0603/front-500",
+      "archivo": "contenido/2026-12-15/musica.md",
+      "subtitulo": "Santana",
+      "estilo": "Rock latino",
+      "asunto": "album-abraxas"
+    },
+    {
+      "fecha": "2026-12-15",
+      "tema": "aprende-finanzas",
+      "titulo": "Cláusulas de ajuste de precio y earn-out en M&A",
+      "subtitulo": "Earn-outs and price adjustments",
+      "estilo": "Fusiones y adquisiciones",
+      "resumen": "Cuando comprador y vendedor no se ponen de acuerdo en el precio, una parte puede quedar condicionada a los resultados futuros: el earn-out.",
+      "asunto": "fin-clausulas-de-ajuste-de-precio-y-earn-out-en-m-a",
+      "archivo": "contenido/2026-12-15/aprende-finanzas.md"
+    },
+    {
+      "fecha": "2026-12-14",
+      "tema": "arte",
+      "titulo": "El Cristo yacente de Gregorio Fernández: la escultura barroca que buscaba conmover",
+      "resumen": "Un Cristo muerto de tamaño natural, con ojos de cristal y heridas que parecen reales: Gregorio Fernández llevó la imaginería al extremo.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Cristo%20yacente%2C%20Gregorio%20Fern%C3%A1ndez%20%28Valladolid%29.jpg?width=1200",
+      "archivo": "contenido/2026-12-14/arte.md",
+      "asunto": "cristo-yacente"
+    },
+    {
+      "fecha": "2026-12-14",
+      "tema": "historia",
+      "titulo": "La carrera al Polo Sur: la victoria de Amundsen y la tragedia de Scott",
+      "resumen": "Amundsen llegó al Polo Sur el 14 de diciembre de 1911. Scott lo alcanzó cinco semanas después y murió en el camino de regreso.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Scotts%20Gruppe%20am%20Polheim-Zelt%20Amundsens.jpg?width=1200",
+      "archivo": "contenido/2026-12-14/historia.md",
+      "asunto": "polo-sur"
+    },
+    {
+      "fecha": "2026-12-14",
+      "tema": "literatura",
+      "titulo": "«Drácula»: el conde de Transilvania que Bram Stoker convirtió en leyenda",
+      "resumen": "Contado en cartas, diarios y recortes de prensa, «Drácula» convirtió a un conde de Transilvania en el vampiro más famoso del mundo.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Dracula-First-Edition-1897.jpg?width=1200",
+      "archivo": "contenido/2026-12-14/literatura.md",
+      "asunto": "dracula"
+    },
+    {
+      "fecha": "2026-12-14",
+      "tema": "musica",
+      "titulo": "Funeral",
+      "resumen": "Grabado después de varias muertes en la familia de sus miembros, el debut de Arcade Fire convirtió el duelo en himnos colectivos.",
+      "imagen": "https://coverartarchive.org/release-group/05affa96-5959-32da-8d75-1c9eb985ca59/front-500",
+      "archivo": "contenido/2026-12-14/musica.md",
+      "subtitulo": "Arcade Fire",
+      "estilo": "Indie rock",
+      "asunto": "album-funeral"
+    },
+    {
+      "fecha": "2026-12-14",
+      "tema": "aprende-finanzas",
+      "titulo": "Tracking error y gestión activa frente a pasiva",
+      "subtitulo": "Tracking error and active versus passive management",
+      "estilo": "Gestión de carteras",
+      "resumen": "¿Cuánto se aleja un fondo de su índice de referencia? El tracking error mide ese riesgo y ayuda a saber si se paga por gestión activa real.",
+      "asunto": "fin-tracking-error-y-gestion-activa-frente-a-pasiva",
+      "archivo": "contenido/2026-12-14/aprende-finanzas.md"
+    },
+    {
+      "fecha": "2026-12-13",
+      "tema": "arte",
+      "titulo": "«Cazadores en la nieve»: el invierno que pintó Brueghel el Viejo",
+      "resumen": "Tres cazadores vuelven de vacío por la nieve mientras abajo los aldeanos patinan: Brueghel pintó el invierno como nadie.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Pieter%20Bruegel%20the%20Elder%20-%20Hunters%20in%20the%20Snow%20%28Winter%29%20-%20Google%20Art%20Project.jpg?width=1200",
+      "archivo": "contenido/2026-12-13/arte.md",
+      "asunto": "cazadores-nieve"
+    },
+    {
+      "fecha": "2026-12-13",
+      "tema": "historia",
+      "titulo": "El fin del apartheid: cómo Sudáfrica pasó de la segregación a la democracia",
+      "resumen": "Tras décadas de segregación racial, Sudáfrica negoció el fin del apartheid. En 1994, Nelson Mandela fue elegido presidente.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/F.W.%20de%20Klerk%2C%20left%2C%20the%20last%20president%20of%20apartheid-era%20South%20Africa%2C%20and%20Nelson%20Mandela%2C%20his%20successor%2C%20wait%20to%20speak%20in%20Philadelphia%2C%20Pennsylvania%20LCCN2011634245.jpg?width=1200",
+      "archivo": "contenido/2026-12-13/historia.md",
+      "asunto": "fin-apartheid"
+    },
+    {
+      "fecha": "2026-12-13",
+      "tema": "literatura",
+      "titulo": "Los sonetos de Quevedo: polvo enamorado contra el paso del tiempo",
+      "resumen": "Satírico, político y poeta del desengaño, Quevedo escribió algunos de los sonetos más intensos sobre el amor y la muerte.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Quevedo%20%28copia%20de%20Vel%C3%A1zquez%29.jpg?width=1200",
+      "archivo": "contenido/2026-12-13/literatura.md",
+      "asunto": "quevedo-sonetos"
+    },
+    {
+      "fecha": "2026-12-13",
+      "tema": "musica",
+      "titulo": "Misplaced Childhood",
+      "resumen": "Marillion convirtió en 1985 los recuerdos de infancia y un desamor en un disco conceptual que llegó a lo más alto de las listas británicas.",
+      "imagen": "https://coverartarchive.org/release-group/06896217-3aba-31d3-8b34-bd193c9e2b98/front-500",
+      "archivo": "contenido/2026-12-13/musica.md",
+      "subtitulo": "Marillion",
+      "estilo": "Rock progresivo",
+      "asunto": "album-misplaced-childhood"
+    },
+    {
+      "fecha": "2026-12-13",
+      "tema": "aprende-finanzas",
+      "titulo": "Ecuación de Black-Scholes",
+      "subtitulo": "Black-Scholes equation",
+      "estilo": "Derivados",
+      "resumen": "La fórmula que en 1973 dio un precio racional a las opciones y transformó los mercados. Cómo se razona sin necesidad de matemáticas avanzadas.",
+      "asunto": "fin-ecuacion-de-black-scholes",
+      "archivo": "contenido/2026-12-13/aprende-finanzas.md"
+    },
+    {
+      "fecha": "2026-12-12",
+      "tema": "arte",
+      "titulo": "La Gran Esfinge de Guiza: el león con rostro humano tallado en la roca",
+      "resumen": "Tallada en la roca de la meseta de Guiza hace unos 4.500 años, la Gran Esfinge sigue guardando secretos sobre quién la hizo y para qué.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Sphinx%20with%20the%20third%20pyramid.jpg?width=1200",
+      "archivo": "contenido/2026-12-12/arte.md",
+      "asunto": "esfinge-guiza"
+    },
+    {
+      "fecha": "2026-12-12",
+      "tema": "historia",
+      "titulo": "Los fenicios y el alfabeto: 22 letras que conquistaron el mundo",
+      "resumen": "Comerciantes y navegantes, los fenicios difundieron por el Mediterráneo un sistema de escritura de 22 signos del que deriva nuestro alfabeto.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/National%20Museum%20of%20Beirut%20%E2%80%93%20Ahiram%20sarcophagus%20inscription%201.jpg?width=1200",
+      "archivo": "contenido/2026-12-12/historia.md",
+      "asunto": "fenicios-alfabeto"
+    },
+    {
+      "fecha": "2026-12-12",
+      "tema": "literatura",
+      "titulo": "«Robinson Crusoe»: el náufrago que inauguró la novela inglesa",
+      "resumen": "Veintiocho años en una isla desierta: la historia de Robinson Crusoe se presentó como verídica y se convirtió en una de las primeras novelas inglesas.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Robinson%20Crusoe%20Walter%20Paget%201896%20286.jpg?width=1200",
+      "archivo": "contenido/2026-12-12/literatura.md",
+      "asunto": "robinson-crusoe"
+    },
+    {
+      "fecha": "2026-12-12",
+      "tema": "musica",
+      "titulo": "Born to Run",
+      "resumen": "Jóvenes que quieren escapar de un pueblo de Nueva Jersey a toda velocidad: Springsteen se jugó su carrera en «Born to Run».",
+      "imagen": "https://coverartarchive.org/release-group/39b22944-7503-3937-8bba-09b17281cc6a/front-500",
+      "archivo": "contenido/2026-12-12/musica.md",
+      "subtitulo": "Bruce Springsteen",
+      "estilo": "Rock",
+      "asunto": "album-born-to-run"
+    },
+    {
+      "fecha": "2026-12-12",
+      "tema": "aprende-finanzas",
+      "titulo": "Paridad cubierta de tipos de interés y su ruptura",
+      "subtitulo": "Covered interest parity breakdown",
+      "estilo": "Divisas",
+      "resumen": "El tipo de cambio a plazo debería reflejar exactamente la diferencia de tipos de interés. Desde 2008 no lo hace, y eso dice mucho del sistema.",
+      "asunto": "fin-paridad-cubierta-de-tipos-de-interes-y-su-ruptur",
+      "archivo": "contenido/2026-12-12/aprende-finanzas.md"
+    },
+    {
+      "fecha": "2026-12-11",
+      "tema": "arte",
+      "titulo": "«El Descendimiento»: el llanto que Rogier van der Weyden pintó como una escultura",
+      "resumen": "Diez figuras de tamaño casi natural lloran a Cristo en una caja dorada: «El Descendimiento» es la gran joya flamenca del Prado.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/El%20Descendimiento%2C%20by%20Rogier%20van%20der%20Weyden%2C%20from%20Prado%20in%20Google%20Earth.jpg?width=1200",
+      "archivo": "contenido/2026-12-11/arte.md",
+      "asunto": "descendimiento-weyden"
+    },
+    {
+      "fecha": "2026-12-11",
+      "tema": "historia",
+      "titulo": "La Revolución rusa: el año en que cayó el zar y llegaron los bolcheviques",
+      "resumen": "En 1917, Rusia vivió dos revoluciones en ocho meses: la que derribó al zar y la que llevó a los bolcheviques al poder.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%9C%D0%B8%D1%82%D0%B8%D0%BD%D0%B3%20%D0%BD%D0%B0%20%D0%9D%D0%B5%D0%B2%D1%81%D0%BA%D0%BE%D0%BC%20%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82%D0%B5%20%281917%29.jpg?width=1200",
+      "archivo": "contenido/2026-12-11/historia.md",
+      "asunto": "revolucion-rusa"
+    },
+    {
+      "fecha": "2026-12-11",
+      "tema": "literatura",
+      "titulo": "«Hojas de hierba»: el canto de Walt Whitman a sí mismo y a todos los demás",
+      "resumen": "Un libro que su autor reescribió durante casi cuarenta años y que cantaba a todos los americanos: «Hojas de hierba» inventó la poesía de Estados Unidos.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Walt%20Whitman%2C%20steel%20engraving%2C%20July%201854.jpg?width=1200",
+      "archivo": "contenido/2026-12-11/literatura.md",
+      "asunto": "hojas-hierba"
+    },
+    {
+      "fecha": "2026-12-11",
+      "tema": "musica",
+      "titulo": "Master of Puppets",
+      "resumen": "Velocidad, precisión y canciones de ocho minutos sobre la manipulación: «Master of Puppets» llevó el thrash metal a su cumbre.",
+      "imagen": "https://coverartarchive.org/release-group/3d00fb45-f8ab-3436-a8e1-b4bfc4d66913/front-500",
+      "archivo": "contenido/2026-12-11/musica.md",
+      "subtitulo": "Metallica",
+      "estilo": "Thrash metal",
+      "asunto": "album-master-of-puppets"
+    },
+    {
+      "fecha": "2026-12-11",
+      "tema": "aprende-finanzas",
+      "titulo": "Apalancamiento operativo y apalancamiento financiero",
+      "subtitulo": "Operating and financial leverage",
+      "estilo": "Finanzas corporativas",
+      "resumen": "Los costes fijos amplifican los cambios en las ventas; la deuda amplifica los del beneficio. Juntos pueden multiplicar ganancias y pérdidas.",
+      "asunto": "fin-apalancamiento-operativo-y-apalancamiento-financiero",
+      "archivo": "contenido/2026-12-11/aprende-finanzas.md"
+    },
+    {
+      "fecha": "2026-12-10",
+      "tema": "arte",
+      "titulo": "Shiva Nataraja: el dios que danza para crear y destruir el universo",
+      "resumen": "Un dios que baila dentro de un círculo de fuego y aplasta la ignorancia: la imagen de Shiva Nataraja resume una filosofía en bronce.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Shiva%20as%20the%20Lord%20of%20Dance%20LACMA%20edit.jpg?width=1200",
+      "archivo": "contenido/2026-12-10/arte.md",
+      "asunto": "shiva-nataraja"
+    },
+    {
+      "fecha": "2026-12-10",
+      "tema": "historia",
+      "titulo": "La Declaración Universal de los Derechos Humanos: el texto que nació de las ruinas de la guerra",
+      "resumen": "El 10 de diciembre de 1948, la ONU aprobó un texto que proclamaba los derechos de todas las personas. Eleanor Roosevelt lo impulsó.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Eleanor%20Roosevelt%20UDHR.jpg?width=1200",
+      "archivo": "contenido/2026-12-10/historia.md",
+      "asunto": "declaracion-ddhh"
+    },
+    {
+      "fecha": "2026-12-10",
+      "tema": "literatura",
+      "titulo": "«La montaña mágica»: siete años en un sanatorio de los Alpes según Thomas Mann",
+      "resumen": "Un joven va a visitar a su primo a un sanatorio de los Alpes durante tres semanas y se queda siete años: así es «La montaña mágica».",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/1924%20Der%20Zauberberg%20%283%29.jpg?width=1200",
+      "archivo": "contenido/2026-12-10/literatura.md",
+      "asunto": "montana-magica"
+    },
+    {
+      "fecha": "2026-12-10",
+      "tema": "musica",
+      "titulo": "The Snow Goose",
+      "resumen": "Un disco instrumental inspirado en un cuento sobre un ganso y un pintor solitario en Dunkerque: el rock progresivo más delicado.",
+      "imagen": "https://coverartarchive.org/release-group/a2fa8db6-17b4-34da-88f6-a8204be451e3/front-500",
+      "archivo": "contenido/2026-12-10/musica.md",
+      "subtitulo": "Camel",
+      "estilo": "Rock progresivo",
+      "asunto": "album-the-snow-goose"
+    },
+    {
+      "fecha": "2026-12-10",
+      "tema": "aprende-finanzas",
+      "titulo": "Creación de mercado y gestión de inventario",
+      "subtitulo": "Market making and inventory risk",
+      "estilo": "Microestructura",
+      "resumen": "El creador de mercado compra y vende sin parar, pero no quiere acumular acciones. Así ajusta sus precios para controlar su inventario.",
+      "asunto": "fin-creacion-de-mercado-y-gestion-de-inventario",
+      "archivo": "contenido/2026-12-10/aprende-finanzas.md"
+    },
+    {
+      "fecha": "2026-12-09",
+      "tema": "arte",
+      "titulo": "«La Venus del espejo»: el desnudo que Velázquez pintó de espaldas",
+      "resumen": "Es el único desnudo femenino de Velázquez que se conserva y un cuadro audaz para la España del siglo XVII: la diosa que no muestra su rostro.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Diego%20Vel%C3%A1zquez%20-%20Rokeby%20Venus.jpg?width=1200",
+      "archivo": "contenido/2026-12-09/arte.md",
+      "asunto": "venus-espejo"
+    },
+    {
+      "fecha": "2026-12-09",
+      "tema": "historia",
+      "titulo": "Zheng He: las flotas del tesoro con las que China llegó hasta África",
+      "resumen": "Décadas antes de Colón, un almirante chino dirigió siete expediciones con cientos de barcos hasta las costas de África. Luego China las suspendió.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/2016%20Malakka%2C%20Stadhuys%20%2809%29.jpg?width=1200",
+      "archivo": "contenido/2026-12-09/historia.md",
+      "asunto": "zheng-he"
+    },
+    {
+      "fecha": "2026-12-09",
+      "tema": "literatura",
+      "titulo": "«Las flores del mal»: el libro que llevó a Baudelaire ante los jueces y abrió la poesía moderna",
+      "resumen": "El libro que llevó a su autor ante los tribunales y cambió la poesía moderna: «Las flores del mal» encuentra belleza en la ciudad y en el pecado.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Fleurs%20du%20mal.jpg?width=1200",
+      "archivo": "contenido/2026-12-09/literatura.md",
+      "asunto": "flores-mal"
+    },
+    {
+      "fecha": "2026-12-09",
+      "tema": "musica",
+      "titulo": "Disintegration",
+      "resumen": "Robert Smith temía cumplir treinta años y grabó un disco lento, inmenso y desolado: «Disintegration» es la obra maestra de The Cure.",
+      "imagen": "https://coverartarchive.org/release-group/494bf606-d2f7-36d0-8340-eadad8601d2b/front-500",
+      "archivo": "contenido/2026-12-09/musica.md",
+      "subtitulo": "The Cure",
+      "estilo": "Rock gótico",
+      "asunto": "album-disintegration"
+    },
+    {
+      "fecha": "2026-12-09",
+      "tema": "aprende-finanzas",
+      "titulo": "Control de la curva de tipos (yield curve control)",
+      "subtitulo": "Yield curve control",
+      "estilo": "Política monetaria",
+      "resumen": "Algunos bancos centrales no solo fijan el tipo a corto plazo: también se comprometen a mantener el tipo de los bonos a varios años.",
+      "asunto": "fin-control-de-la-curva-de-tipos-yield-curve-control",
+      "archivo": "contenido/2026-12-09/aprende-finanzas.md"
+    },
+    {
       "fecha": "2026-12-08",
       "tema": "economia",
       "titulo": "La Eurocámara respalda a Hernández de Cos para presidir el BCE con 41 votos a favor",
@@ -1258,6 +2362,102 @@
       "resumen": "Pedir prestado en una divisa barata para invertir en otra que paga más: el carry trade funciona hasta que de pronto deja de hacerlo.",
       "asunto": "fin-carry-trade-y-riesgo-de-liquidacion-brusca",
       "archivo": "contenido/2026-11-24/aprende-finanzas.md"
+    },
+    {
+      "fecha": "2026-11-23",
+      "tema": "arte",
+      "titulo": "«El caminante sobre el mar de nubes»: la espalda más famosa del romanticismo",
+      "resumen": "Un hombre de espaldas frente a un océano de niebla: el cuadro de Friedrich se convirtió en la imagen misma del romanticismo.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Caspar%20David%20Friedrich%20-%20Wanderer%20above%20the%20Sea%20of%20Fog.jpeg?width=1200",
+      "archivo": "contenido/2026-11-23/arte.md",
+      "asunto": "caminante-niebla"
+    },
+    {
+      "fecha": "2026-11-23",
+      "tema": "historia",
+      "titulo": "La Carta Magna: el pacto de 1215 que puso límites al poder del rey",
+      "resumen": "Un rey acorralado por sus barones firmó en 1215 un documento que limitaba su poder. Fracasó en pocos meses, pero su idea sobrevivió.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Magna%20Carta%20%28British%20Library%20Cotton%20MS%20Augustus%20II.106%29.jpg?width=1200",
+      "archivo": "contenido/2026-11-23/historia.md",
+      "asunto": "carta-magna"
+    },
+    {
+      "fecha": "2026-11-23",
+      "tema": "literatura",
+      "titulo": "Las «Coplas por la muerte de su padre»: la elegía de Jorge Manrique que sigue viva cinco siglos después",
+      "resumen": "«Nuestras vidas son los ríos que van a dar en la mar»: Jorge Manrique escribió en el siglo XV la gran elegía de la lengua española.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Rodrigo%20de%20Valdepe%C3%B1as%20%281560%29%20Glosa%20a%20las%20Coplas%20de%20Jorge%20Manrique%20y%20otros%20versos.png?width=1200",
+      "archivo": "contenido/2026-11-23/literatura.md",
+      "asunto": "coplas-manrique"
+    },
+    {
+      "fecha": "2026-11-23",
+      "tema": "musica",
+      "titulo": "Thick as a Brick",
+      "resumen": "Un único tema de 43 minutos presentado como el poema de un niño prodigio: Jethro Tull se burló del rock progresivo y lo bordó.",
+      "imagen": "https://coverartarchive.org/release-group/13081627-5418-300c-af24-f65875ab61b7/front-500",
+      "archivo": "contenido/2026-11-23/musica.md",
+      "subtitulo": "Jethro Tull",
+      "estilo": "Rock progresivo",
+      "asunto": "album-thick-as-a-brick"
+    },
+    {
+      "fecha": "2026-11-23",
+      "tema": "aprende-finanzas",
+      "titulo": "Capital circulante y ciclo de conversión de caja",
+      "subtitulo": "Working capital and cash conversion cycle",
+      "estilo": "Finanzas corporativas",
+      "resumen": "Una empresa puede tener beneficios y quedarse sin caja. El ciclo de conversión de caja mide cuánto dinero se queda atrapado en el negocio.",
+      "asunto": "fin-capital-circulante-y-ciclo-de-conversion-de-caja",
+      "archivo": "contenido/2026-11-23/aprende-finanzas.md"
+    },
+    {
+      "fecha": "2026-11-22",
+      "tema": "arte",
+      "titulo": "La Piedad del Vaticano: la única obra que Miguel Ángel firmó",
+      "resumen": "Miguel Ángel tenía veinticuatro años cuando talló la Piedad del Vaticano, la única obra que firmó y la que lo hizo famoso.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Pieta%20de%20Michelangelo%20-%20Vaticano.jpg?width=1200",
+      "archivo": "contenido/2026-11-22/arte.md",
+      "asunto": "piedad-vaticano"
+    },
+    {
+      "fecha": "2026-11-22",
+      "tema": "historia",
+      "titulo": "Aníbal y los Alpes: la marcha imposible del general cartaginés contra Roma",
+      "resumen": "Con decenas de elefantes y miles de soldados, Aníbal cruzó los Alpes en pleno otoño para atacar Roma desde el norte. Casi lo consigue.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Hannibal%20traverse%20le%20Rh%C3%B4ne%20Henri%20Motte%201878.jpg?width=1200",
+      "archivo": "contenido/2026-11-22/historia.md",
+      "asunto": "anibal-alpes"
+    },
+    {
+      "fecha": "2026-11-22",
+      "tema": "literatura",
+      "titulo": "«Ulises»: el día de Dublín que James Joyce convirtió en una odisea",
+      "resumen": "Un solo día de junio en Dublín y cientos de páginas experimentales: «Ulises» de Joyce fue prohibido, admirado y temido a partes iguales.",
+      "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Ulysses%20by%20James%20Joyce%20-%20first%20edition%2C%201922.jpg?width=1200",
+      "archivo": "contenido/2026-11-22/literatura.md",
+      "asunto": "ulises-joyce"
+    },
+    {
+      "fecha": "2026-11-22",
+      "tema": "musica",
+      "titulo": "Canción animal",
+      "resumen": "El quinto disco de Soda Stereo trajo guitarras más duras y canciones eternas como «De música ligera»: rock latino en estado puro.",
+      "imagen": "https://coverartarchive.org/release-group/fdf231ee-2d2b-3238-8adc-352475606e6a/front-500",
+      "archivo": "contenido/2026-11-22/musica.md",
+      "subtitulo": "Soda Stereo",
+      "estilo": "Rock",
+      "asunto": "album-cancion-animal"
+    },
+    {
+      "fecha": "2026-11-22",
+      "tema": "aprende-finanzas",
+      "titulo": "Hipótesis de mercados eficientes y sus tres formas",
+      "subtitulo": "Efficient market hypothesis",
+      "estilo": "Teoría de mercados",
+      "resumen": "¿Se puede ganar sistemáticamente al mercado? La hipótesis de mercados eficientes dice que no, y distingue tres grados de eficiencia.",
+      "asunto": "fin-hipotesis-de-mercados-eficientes-y-sus-tres-form",
+      "archivo": "contenido/2026-11-22/aprende-finanzas.md"
     },
     {
       "fecha": "2026-11-21",

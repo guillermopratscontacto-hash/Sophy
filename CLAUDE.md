@@ -32,6 +32,8 @@ Una sola racha general: cuenta el día si se completa cualquier cosa (pieza, pa�
 
 ## La rutina diaria (importante: gasta tokens)
 
+**En pausa desde el 8/12/2026** (desactivada con `RemoteTrigger update {"enabled": false}`, no borrada). Ese día se publicaron de golpe todos los borradores hasta el 31/12 (incluidos el 22 y 23/11, que no salieron): están en `contenido/` y en el índice con su fecha, y la web (`iniciar` en `app.js`) oculta las entradas con fecha posterior a hoy. News y Finanzas no tienen piezas nuevas desde el 9/12. Si se reactiva la rutina antes del 1/1/2027, `publicar` se negará («La edición de hoy ya está en el índice») porque esos días ya tienen entradas: hay que adaptarlo antes.
+
 - Encargo en la nube: `trig_01QGLkaZ6fi6dSS4iUq91dof` («Sophy: edición diaria», cron `30 1 * * *` UTC, modelo Sonnet). Lee `RUTINA.md`, que le manda usar `python3 rutina/sophy.py` en cinco pasos: `preparar`, `leer`, `imagenes`, escribir, `publicar`. Se gestiona con la herramienta `RemoteTrigger` (`get`, `update`, `list_runs`, `get_run_log`).
 - **El objetivo es que dé pocos pasos**: cada paso relee toda la conversación. Primera ejecución sin optimizar: 57 pasos; con el sistema nuevo, 32. Mira el registro de cada ejecución para ver qué le hace perder pasos.
 - Reglas de contenido de Guillermo: Arte solo cuadros o esculturas; Literatura solo novelas y poemas; Música solo rock, rock progresivo y géneros cercanos.
@@ -58,7 +60,7 @@ Una sola racha general: cuenta el día si se completa cualquier cosa (pieza, pa�
 
 - Mirar el registro de la rutina del 15 de octubre (¿cuántos pasos? ¿falló algo?) y el del sábado 17 (primera con Finanzas).
 - Excel de fechas límite (`Sophy - fechas limite de contenido.xlsx`, en OneDrive y en la carpeta del repo, fuera de git): actualizarlo cuando cambie el contenido preparado.
-- Contenido escrito de antemano hasta el 31/12/2026 (Cultura, Música, Aprende finanzas en `rutina/borradores/`; 82 países, que llegan al 31/12 para quien empezó el 12/10). Para 2027 hay que preparar otra tanda; las listas de `rutina/` están agotadas hasta esa fecha. Los textos están escritos de memoria y las imágenes no se revisaron una a una. Scripts y textos de origen en la rama `trabajo-contenido-2026` (`trabajo/`).
+- Contenido escrito de antemano hasta el 31/12/2026 (Cultura, Música, Aprende finanzas, ya en `contenido/` con fecha futura; 82 países, que llegan al 31/12 para quien empezó el 12/10). Para 2027 hay que preparar otra tanda; las listas de `rutina/` están agotadas hasta esa fecha. Los textos están escritos de memoria y las imágenes no se revisaron una a una. Scripts y textos de origen en la rama `trabajo-contenido-2026` (`trabajo/`).
 - Términos y condiciones: la página `#/terminos` es un borrador; conviene una revisión profesional si hay usuarios desconocidos.
 - Sin probar en dispositivos reales: móvil/iPhone (cabecera, carrusel de fotos, minijuegos), ratón y deslizar con el dedo.
 - La rutina se lanza en hora UTC: a las 3:30 en horario de verano y a las 2:30 en invierno.

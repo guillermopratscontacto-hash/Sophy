@@ -2752,6 +2752,9 @@ if (typeof document !== "undefined") (function () {
       const r = await fetch("contenido/indice.json", { cache: "no-cache" });
       if (!r.ok) throw new Error(r.status);
       indice = await r.json();
+      // Las piezas escritas de antemano ya están en el índice con su fecha: solo se muestran a partir de ese día.
+      const hoy = fechaLocal();
+      indice.entradas = indice.entradas.filter((e) => e.fecha <= hoy);
     } catch {
       $vista.innerHTML = '<p class="error">No se ha podido cargar el contenido. Recarga la página.</p>';
       return;
